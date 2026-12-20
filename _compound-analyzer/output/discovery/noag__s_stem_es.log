@@ -1,0 +1,13 @@
+noag__s_stem_es: vocab 9356, seeds 1514, held out 123, stand-in negatives 685
+round 0: calibration [0.299] 1.27; cross-fitted seeds accepted 0.161, stand-in simplex words accepted 0.045; accepted 242 of 7842 non-seed words  31s
+  linking-score AUC, seeds vs stand-ins: 0.692
+  soft pairs for the next round: 552 (total weight 120)
+round 1: calibration [0.275] 1.03; cross-fitted seeds accepted 0.035, stand-in simplex words accepted 0.029; accepted 122 of 7842 non-seed words  59s
+  linking-score AUC, seeds vs stand-ins: 0.677
+  soft pairs for the next round: 258 (total weight 61)
+round 2: calibration [0.279] 1.08; cross-fitted seeds accepted 0.055, stand-in simplex words accepted 0.038; accepted 142 of 7842 non-seed words  85s
+  linking-score AUC, seeds vs stand-ins: 0.679
+  soft pairs for the next round: 299 (total weight 71)
+kept round 0 (AUC 0.692); 242 non-seed words accepted
+held-out s_stem_es: detected 1.6, seam 0.8, m1 0.8, m2 0.0, all 0.0, forced_seam 74.0, forced_all 33.3; member form top-1 seed 0.5 -> final 0.5; strategy rule recovered: False []
+done 86s

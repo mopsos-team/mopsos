@@ -1,0 +1,13 @@
+ag__none: vocab 9356, seeds 1637, held out 0, stand-in negatives 685
+AG done 281s
+round 0: calibration [0.115, 1.025] 1.55; cross-fitted seeds accepted 0.899, stand-in simplex words accepted 0.053; accepted 3714 of 7719 non-seed words  295s
+  linking-score AUC, seeds vs stand-ins: 0.919
+  soft pairs for the next round: 19588 (total weight 2372)
+round 1: calibration [0.042, 1.143] 1.02; cross-fitted seeds accepted 0.905, stand-in simplex words accepted 0.070; accepted 3945 of 7719 non-seed words  322s
+  linking-score AUC, seeds vs stand-ins: 0.902
+  soft pairs for the next round: 22786 (total weight 2531)
+round 2: calibration [0.005, 1.196] 0.81; cross-fitted seeds accepted 0.916, stand-in simplex words accepted 0.069; accepted 3964 of 7719 non-seed words  348s
+  linking-score AUC, seeds vs stand-ins: 0.894
+  soft pairs for the next round: 23148 (total weight 2561)
+kept round 0 (AUC 0.919); 3714 non-seed words accepted
+done 349s

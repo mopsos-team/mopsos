@@ -1,0 +1,211 @@
+{
+ "report": {
+  "name": "noag__s_stem_es",
+  "system": "noag",
+  "heldout": "s_stem_es",
+  "n_heldout": 123,
+  "calibration": [
+   [
+    0.29948104514080026
+   ],
+   1.2727353885276182
+  ],
+  "round_kept": 0,
+  "auc": 0.69179675823699,
+  "accepted": 242,
+  "pool": 7842,
+  "seed_recall_crossfit": 0.16116248348745046,
+  "standin_fp": 0.04525547445255475,
+  "new_rules_G1": 0,
+  "new_rules_G2": 0,
+  "detected": 0.016260162601626018,
+  "seam": 0.008130081300813009,
+  "m1": 0.008130081300813009,
+  "m2": 0.0,
+  "all": 0.0,
+  "forced_detected": 1.0,
+  "forced_seam": 0.7398373983739838,
+  "forced_m1": 0.5447154471544715,
+  "forced_m2": 0.42276422764227645,
+  "forced_all": 0.3333333333333333,
+  "strategy_rules": [],
+  "form_top1_seed": 0.005376344086021506,
+  "form_top1_final": 0.005376344086021506,
+  "strategy_recovered": false
+ },
+ "inventory_G1": [
+  {
+   "change": [
+    null,
+    "οσ",
+    ""
+   ],
+   "members": 94,
+   "seed_hits": 118.0,
+   "new": false,
+   "examples": [
+    "αγκοσ",
+    "αγροσ",
+    "αθλοσ",
+    "αιδοσ",
+    "αινοσ",
+    "αιολοσ",
+    "αιποσ",
+    "ακροσ"
+   ]
+  },
+  {
+   "change": [
+    null,
+    "σ",
+    ""
+   ],
+   "members": 24,
+   "seed_hits": 742.0,
+   "new": false,
+   "examples": [
+    "αιγισ",
+    "αλλοσ",
+    "απασ",
+    "αυτοσ",
+    "βουσ",
+    "δρυσ",
+    "εισ",
+    "ερισ"
+   ]
+  },
+  {
+   "change": [
+    null,
+    "η",
+    ""
+   ],
+   "members": 21,
+   "seed_hits": 16.0,
+   "new": false,
+   "examples": [
+    "απατη",
+    "αρνη",
+    "αυλη",
+    "γυνη",
+    "δινη",
+    "δουλη",
+    "ηχη",
+    "θρακη"
+   ]
+  },
+  {
+   "change": [
+    null,
+    "",
+    ""
+   ],
+   "members": 15,
+   "seed_hits": 1200.0,
+   "new": false,
+   "examples": [
+    "αια",
+    "αλη",
+    "αμφι",
+    "ανα",
+    "αυ",
+    "αψ",
+    "εκ",
+    "εν"
+   ]
+  },
+  {
+   "change": [
+    null,
+    "α",
+    ""
+   ],
+   "members": 12,
+   "seed_hits": 50.0,
+   "new": false,
+   "examples": [
+    "αιμα",
+    "αισα",
+    "ανα",
+    "αντα",
+    "δια",
+    "ερμα",
+    "ηρα",
+    "παρα"
+   ]
+  }
+ ],
+ "inventory_G2": [
+  {
+   "change": [
+    null,
+    "",
+    ""
+   ],
+   "members": 67,
+   "seed_hits": 694.0,
+   "new": false,
+   "examples": [
+    "αγκαιοσ",
+    "αγοσ",
+    "αδησ",
+    "αδοσ",
+    "αιξ",
+    "ακοσ",
+    "αλοσ",
+    "αλτησ"
+   ]
+  },
+  {
+   "change": [
+    null,
+    "η",
+    "οσ"
+   ],
+   "members": 6,
+   "seed_hits": 126.0,
+   "new": false,
+   "examples": [
+    "αρνη",
+    "ατη",
+    "αυλη",
+    "βουλη",
+    "οιμη",
+    "υλη"
+   ]
+  },
+  {
+   "change": [
+    null,
+    "α",
+    "οσ"
+   ],
+   "members": 5,
+   "seed_hits": 54.0,
+   "new": false,
+   "examples": [
+    "αια",
+    "ανια",
+    "ηνια",
+    "σκια",
+    "σχεδια"
+   ]
+  },
+  {
+   "change": [
+    null,
+    "ν",
+    "σ"
+   ],
+   "members": 4,
+   "seed_hits": 124.0,
+   "new": false,
+   "examples": [
+    "αρον",
+    "δακρυον",
+    "οστεον",
+    "σφυρον"
+   ]
+  }
+ ]
+}

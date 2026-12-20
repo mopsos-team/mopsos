@@ -435,6 +435,21 @@
     } catch (e) { return ""; }
   }
 
+  // Citations logged word by word in the encoder. Those of the Iliad come from
+  // the older catalogue, and there the corpus tokens alone decide.
+  const isEncoded = (a) => a.work !== "Iliad";
+  // The compound a citation names: the exact headword, else the same spelling
+  // without accents. "(*)" marks a citation of a derivative.
+  function citedItem(a) {
+    return compoundByLemma.get(String(a.compound).replace(" (*)", "")) || compoundByKey.get(normalizeGreek(a.compound));
+  }
+  const citation = (a) => a.work + " " + a.book + "." + a.line_num;
+  // Fragments and lines can carry a letter (fr. 23a, line 929b).
+  function byCitation(a, b) {
+    const part = (x, y) => String(x).localeCompare(String(y), "en", { numeric: true });
+    return a.work.localeCompare(b.work) || part(a.book, b.book) || part(a.line_num, b.line_num);
+  }
+
   const attSetCache = new Map();
   function attestedSetFor(work) {
     if (attSetCache.has(work)) return attSetCache.get(work);
@@ -442,7 +457,8 @@
     // as attested in a work when its lemma_search, or one of its Include
     // derivatives, occurs among that work's tokens — so every corpus work
     // (Iliad, Odyssey, Theogony, Works and Days) is selectable, not only the
-    // works the catalogue itself cites.
+    // works the catalogue itself cites. The encoded citations count as well:
+    // they are all there is for a text outside the corpus.
     const lemmas = new Set(SQL.objects("SELECT DISTINCT lemma_search k FROM " + q(TABLE) +
       " WHERE work = " + sqlStr(work) + ";").map((r) => r.k));
     const forms = new Set(SQL.objects("SELECT DISTINCT form_search k FROM " + q(TABLE) +
@@ -452,6 +468,10 @@
       .filter((it) => lemmas.has(it.key) || [...it.incLemma].some((k) => lemmas.has(k)) ||
         [...it.incForm].some((k) => forms.has(k)))
       .map((it) => it.lemma));
+    compoundAttestations.forEach((a) => {
+      const it = a.work === work && isEncoded(a) && citedItem(a);
+      if (it) s.add(it.lemma);
+    });
     attSetCache.set(work, s);
     return s;
   }
@@ -1176,7 +1196,7 @@
     const citeKeys = new Set([item.key, ...item.include.map((i) => i.key)]);
     const attested = compoundAttestations
       .filter((a) => citeKeys.has(normalizeGreek(a.compound)))
-      .sort((a, b) => a.work.localeCompare(b.work) || Number(a.book) - Number(b.book) || Number(a.line_num) - Number(b.line_num));
+      .sort(byCitation);
 
     let html = '<table class="paradigm-table"><tbody>';
     html += "<tr><th>Compound</th><td>" + UI.esc(item.display) +
@@ -1235,11 +1255,21 @@
         html += '<p class="small-muted" style="margin:.3rem 0 0;">Also at: ' + UI.esc(rest) +
           (occ.length > withText.length + 40 ? ", \u2026" : "") + "</p>";
       }
+      // encoded citations that the corpus tokens above do not cover
+      const found = new Set(occ.map((o) => o.w + " " + o.b + "." + o.v));
+      const more = [...new Set(attested.filter((a) => isEncoded(a) && !found.has(citation(a))).map(citation))];
+      if (more.length) {
+        html += '<p class="small-muted" style="margin:.6rem 0 0;"><strong>Other encoded citations</strong> (' + more.length +
+          "): " + UI.esc(more.join("; ")) + "</p>";
+      }
     } else if (attested.length) {
       // no corpus tokens for this spelling: fall back to the catalogue's citations
       html += '<p class="small-muted" style="margin:.6rem 0 .25rem;"><strong>Catalogue citations</strong> (' + attested.length +
         "\u00d7; the compound catalogue records these, but the corpus has no aligned tokens of this spelling)</p>";
-      html += attested.slice(0, 12).map((a) => '<div class="scan-ex">' + UI.esc(a.work + " " + a.book + "." + a.line_num) + "</div>").join("");
+      html += attested.slice(0, 12).map((a) => '<div class="scan-ex">' + UI.esc(citation(a)) + "</div>").join("");
+      if (attested.length > 12) {
+        html += '<p class="small-muted" style="margin:.3rem 0 0;">Also at: ' + UI.esc(attested.slice(12).map(citation).join("; ")) + "</p>";
+      }
     } else {
       html += '<p class="small-muted" style="margin-top:.5rem;">Not attested in the corpus under this spelling.</p>';
     }
@@ -1492,9 +1522,12 @@
     let compoundsOk = true;
     try {
       buildCompoundData();
-      // every corpus work is selectable; the filter itself is lemma matching
-      // against the morphology table (see attestedSetFor)
-      UI.fillSelect(el.cmpWork, SQL.distinct("work"), { head: "(all works)" });
+      // every corpus work is selectable, and after them the other texts whose
+      // compounds have been encoded (see attestedSetFor)
+      const corpusWorks = SQL.distinct("work");
+      const encodedWorks = [...new Set(compoundAttestations.map((a) => a.work))]
+        .filter((w) => !corpusWorks.includes(w)).sort((a, b) => a.localeCompare(b));
+      UI.fillSelect(el.cmpWork, corpusWorks.concat(encodedWorks), { head: "(all works)" });
 
       /* Every filter control's options are computed from the compounds that
        * match every OTHER current filter, so the two slots stay mutually

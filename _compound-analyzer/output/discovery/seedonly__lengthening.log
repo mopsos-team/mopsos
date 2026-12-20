@@ -1,0 +1,8 @@
+seedonly__lengthening: vocab 9356, seeds 1537, held out 100, stand-in negatives 685
+AG seams read from seams_lengthening_c4_i120.pkl
+round 0: calibration [0.11, 0.88] 1.38; cross-fitted seeds accepted 0.882, stand-in simplex words accepted 0.050; accepted 3619 of 7819 non-seed words  16s
+  linking-score AUC, seeds vs stand-ins: 0.917
+  soft pairs for the next round: 18298 (total weight 2224)
+kept round 0 (AUC 0.917); 3619 non-seed words accepted
+held-out lengthening: detected 73.0, seam 47.0, m1 26.0, m2 7.0, all 5.0, forced_seam 59.0, forced_all 8.0; member form top-1 seed 0.0 -> final 0.0; strategy rule recovered: False []
+done 17s

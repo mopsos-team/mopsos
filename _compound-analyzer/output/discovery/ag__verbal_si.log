@@ -1,0 +1,14 @@
+ag__verbal_si: vocab 9356, seeds 1615, held out 22, stand-in negatives 685
+AG done 242s
+round 0: calibration [0.098, 0.861] 1.25; cross-fitted seeds accepted 0.879, stand-in simplex words accepted 0.047; accepted 3541 of 7741 non-seed words  258s
+  linking-score AUC, seeds vs stand-ins: 0.909
+  soft pairs for the next round: 17710 (total weight 2142)
+round 1: calibration [0.023, 0.99] 0.73; cross-fitted seeds accepted 0.906, stand-in simplex words accepted 0.061; accepted 3880 of 7741 non-seed words  287s
+  linking-score AUC, seeds vs stand-ins: 0.894
+  soft pairs for the next round: 21839 (total weight 2356)
+round 2: calibration [-0.013, 1.047] 0.54; cross-fitted seeds accepted 0.903, stand-in simplex words accepted 0.066; accepted 3914 of 7741 non-seed words  316s
+  linking-score AUC, seeds vs stand-ins: 0.887
+  soft pairs for the next round: 22375 (total weight 2399)
+kept round 0 (AUC 0.909); 3541 non-seed words accepted
+held-out verbal_si: detected 81.8, seam 72.7, m1 4.5, m2 59.1, all 4.5, forced_seam 81.8, forced_all 4.5; member form top-1 seed 0.0 -> final 0.0; strategy rule recovered: True [([None, 'οσ', 'εσι'], 3, 10.0)]
+done 317s

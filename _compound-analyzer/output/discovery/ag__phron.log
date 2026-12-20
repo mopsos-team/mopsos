@@ -1,0 +1,14 @@
+ag__phron: vocab 9356, seeds 1612, held out 25, stand-in negatives 685
+AG seams read from seams_phron_c4_i120.pkl
+round 0: calibration [0.123, 1.006] 1.53; cross-fitted seeds accepted 0.887, stand-in simplex words accepted 0.053; accepted 3507 of 7744 non-seed words  16s
+  linking-score AUC, seeds vs stand-ins: 0.915
+  soft pairs for the next round: 17338 (total weight 2205)
+round 1: calibration [0.042, 1.141] 0.94; cross-fitted seeds accepted 0.904, stand-in simplex words accepted 0.063; accepted 3876 of 7744 non-seed words  43s
+  linking-score AUC, seeds vs stand-ins: 0.897
+  soft pairs for the next round: 21766 (total weight 2424)
+round 2: calibration [0.003, 1.198] 0.72; cross-fitted seeds accepted 0.908, stand-in simplex words accepted 0.070; accepted 3927 of 7744 non-seed words  70s
+  linking-score AUC, seeds vs stand-ins: 0.888
+  soft pairs for the next round: 22399 (total weight 2472)
+kept round 0 (AUC 0.915); 3507 non-seed words accepted
+held-out phron: detected 20.0, seam 4.0, m1 4.0, m2 4.0, all 4.0, forced_seam 44.0, forced_all 24.0; member form top-1 seed 0.0 -> final 0.0; strategy rule recovered: False []
+done 72s

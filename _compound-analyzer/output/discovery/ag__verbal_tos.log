@@ -1,0 +1,14 @@
+ag__verbal_tos: vocab 9356, seeds 1478, held out 159, stand-in negatives 685
+AG done 248s
+round 0: calibration [0.132, 1.09] 1.71; cross-fitted seeds accepted 0.903, stand-in simplex words accepted 0.054; accepted 3787 of 7878 non-seed words  265s
+  linking-score AUC, seeds vs stand-ins: 0.926
+  soft pairs for the next round: 19444 (total weight 2456)
+round 1: calibration [0.055, 1.234] 1.15; cross-fitted seeds accepted 0.915, stand-in simplex words accepted 0.067; accepted 4087 of 7878 non-seed words  295s
+  linking-score AUC, seeds vs stand-ins: 0.911
+  soft pairs for the next round: 23536 (total weight 2666)
+round 2: calibration [0.015, 1.294] 0.94; cross-fitted seeds accepted 0.915, stand-in simplex words accepted 0.070; accepted 4121 of 7878 non-seed words  325s
+  linking-score AUC, seeds vs stand-ins: 0.902
+  soft pairs for the next round: 23994 (total weight 2712)
+kept round 0 (AUC 0.926); 3787 non-seed words accepted
+held-out verbal_tos: detected 83.6, seam 60.4, m1 29.6, m2 2.5, all 1.9, forced_seam 66.0, forced_all 1.9; member form top-1 seed 1.8 -> final 1.8; strategy rule recovered: True [([None, '', 'τοσ'], 4, 8.0)]
+done 326s

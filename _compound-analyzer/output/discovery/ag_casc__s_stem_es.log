@@ -1,0 +1,16 @@
+ag_casc__s_stem_es: vocab 9356, seeds 1514, held out 123, stand-in negatives 685
+cascade: first run (all seeds) to seed the link and suffix caches
+cascade seeds: links ['', 'ο', 'ι', 'α', 'η', 'σι', 'σ', 'υ', 'γ', 'μ', 'ν', 'αι', 'λ', 'το', 'ει']
+AG done 301s
+round 0: calibration [0.113, 1.034] 1.53; cross-fitted seeds accepted 0.900, stand-in simplex words accepted 0.054; accepted 3792 of 7842 non-seed words  317s
+  linking-score AUC, seeds vs stand-ins: 0.914
+  soft pairs for the next round: 19477 (total weight 2412)
+round 1: calibration [0.038, 1.164] 0.97; cross-fitted seeds accepted 0.915, stand-in simplex words accepted 0.064; accepted 4073 of 7842 non-seed words  349s
+  linking-score AUC, seeds vs stand-ins: 0.898
+  soft pairs for the next round: 23329 (total weight 2592)
+round 2: calibration [0.004, 1.213] 0.79; cross-fitted seeds accepted 0.915, stand-in simplex words accepted 0.070; accepted 4072 of 7842 non-seed words  381s
+  linking-score AUC, seeds vs stand-ins: 0.885
+  soft pairs for the next round: 23465 (total weight 2609)
+kept round 0 (AUC 0.914); 3792 non-seed words accepted
+held-out s_stem_es: detected 87.0, seam 80.5, m1 52.0, m2 51.2, all 33.3, forced_seam 89.4, forced_all 33.3; member form top-1 seed 0.5 -> final 0.5; strategy rule recovered: False []
+done 383s
