@@ -1,4 +1,0 @@
-# third-party papers: kept out of the public repository
-literature/
-# model checkpoints
-output/*.pt

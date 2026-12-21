@@ -1,12 +1,11 @@
 compound,work,book,line_num
 Ἀβάρβαρος (*),Iliad,6,22
 ἄβροτος,Iliad,14,78
-ἄβροτος,Iliad,14,177
-ἄβροτος (*),Iliad,14,170
-ἄβροτος (*),Iliad,14,172
-ἄβροτος (*),Iliad,14,177
-ἀγακλής,Iliad,17,716
-ἀγακλής,Iliad,21,379
+ἄμβροτος (*),Iliad,14,177
+ἄμβροτος (*),Iliad,14,170
+ἄμβροτος (*),Iliad,14,172
+ἀγακλῆς,Iliad,17,716
+ἀγακλῆς,Iliad,21,379
 Ἀγακλῆς,Iliad,16,571
 ἀγακλῆς,Iliad,16,738
 ἀγακλῆς,Iliad,23,529
@@ -15,8 +14,8 @@ compound,work,book,line_num
 ἀγάννιφος,Iliad,18,186
 ἀγανόφρων,Iliad,20,467
 ἀγάνωρ (*),Iliad,22,456
-Ἀγάσθενος ,Iliad,2,624
-Ἀγήνορος,Iliad,20,474
+Ἀγασθένης,Iliad,2,624
+Ἀγήνωρ,Iliad,20,474
 Ἀγήνωρ,Iliad,13,490
 Ἀγήνωρ,Iliad,13,598
 Ἀγήνωρ,Iliad,14,425
@@ -67,7 +66,7 @@ compound,work,book,line_num
 ἀθάνατος,Iliad,2,14
 ἀθάνατος,Iliad,2,31
 ἀθάνατος,Iliad,2,49
-ἀθάνατος,Iliad,2,67
+ἀθάνατος,Iliad,2,68
 ἀθάνατος,Iliad,2,306
 ἀθάνατος,Iliad,2,447
 ἀθάνατος,Iliad,2,741
@@ -152,7 +151,7 @@ compound,work,book,line_num
 ἀθάνατος,Iliad,23,207
 ἀθάνατος,Iliad,23,277
 ἀθάνατος,Iliad,23,546
-ἀθάνατος,Iliad,23,787
+ἀθάνατος,Iliad,23,788
 ἀθάνατος,Iliad,24,32
 ἀθάνατος,Iliad,24,61
 ἀθάνατος,Iliad,24,91
@@ -161,7 +160,7 @@ compound,work,book,line_num
 ἀθάνατος,Iliad,24,135
 ἀθάνατος,Iliad,24,426
 ἀθάνατος,Iliad,24,464
-ἀθάνατος,Iliad,24,694
+ἀθάνατος,Iliad,24,693
 ἀθέμιστος,Iliad,9,63
 ἀθέσφατος,Iliad,3,4
 ἀθέσφατος,Iliad,10,6
@@ -181,7 +180,7 @@ compound,work,book,line_num
 αἰολομίτρης,Iliad,5,707
 αἰολόπωλος,Iliad,3,185
 ἀκάκης (*),Iliad,16,185
-ἀκήδεστοι,Iliad,6,60
+ἀκήδεστος,Iliad,6,60
 ἀκηδής,Iliad,21,123
 ἀκηδής,Iliad,24,526
 ἀκηδής (*),Iliad,24,417
@@ -201,7 +200,7 @@ compound,work,book,line_num
 ἀκριτόφυλλον,Iliad,2,868
 ἀκρόκομος,Iliad,4,533
 ἀλήϊος,Iliad,9,267
-ἀλήϊος ἀ/ἀν,Iliad,9,125
+ἀλήϊος,Iliad,9,125
 Ἁλίζωνος,Iliad,2,856
 Ἁλίζωνος,Iliad,5,39
 Ἄλκανδρος,Iliad,5,678
@@ -209,17 +208,13 @@ compound,work,book,line_num
 ἀμαχητί,Iliad,21,437
 ἄμβροτος,Iliad,5,339
 ἄμβροτος,Iliad,5,870
-ἄμβροτος,Iliad,16,336
 ἄμβροτος,Iliad,16,381
 ἄμβροτος,Iliad,16,670
-ἄμβροτος,Iliad,16,670
-ἄμβροτος,Iliad,16,680
 ἄμβροτος,Iliad,16,680
 ἄμβροτος,Iliad,16,867
 ἄμβροτος,Iliad,17,202
 ἄμβροτος,Iliad,20,358
 ἄμβροτος,Iliad,22,9
-ἄμβροτος,Iliad,22,279
 ἄμβροτος,Iliad,24,460
 ἄμβροτος (*),Iliad,5,777
 ἄμβροτος (*),Iliad,5,338
@@ -241,9 +236,9 @@ compound,work,book,line_num
 ἀμήχανος,Iliad,15,14
 ἀμήχανος,Iliad,16,29
 ἀμήχανος,Iliad,19,273
-ἀμιτροχίτωνας,Iliad,16,419
-ἀμύμοων,Iliad,16,119
-ἀμυμων,Iliad,12,88
+ἀμιτροχίτων,Iliad,16,419
+ἀμύμων,Iliad,16,119
+ἀμύμων,Iliad,12,88
 ἀμύμων,Iliad,2,674
 ἀμύμων,Iliad,2,770
 ἀμύμων,Iliad,2,876
@@ -269,7 +264,7 @@ compound,work,book,line_num
 ἀμύμων,Iliad,11,518
 ἀμύμων,Iliad,11,692
 ἀμύμων,Iliad,11,835
-ἀμύμων,Iliad,13,636
+ἀμύμων,Iliad,13,637
 ἀμύμων,Iliad,13,641
 ἀμύμων,Iliad,13,790
 ἀμύμων,Iliad,14,115
@@ -280,7 +275,7 @@ compound,work,book,line_num
 ἀμύμων,Iliad,16,140
 ἀμύμων,Iliad,16,152
 ἀμύμων,Iliad,16,197
-ἀμύμων,Iliad,16,855
+ἀμύμων,Iliad,16,854
 ἀμύμων,Iliad,19,245
 ἀμύμων,Iliad,17,10
 ἀμύμων,Iliad,17,186
@@ -300,7 +295,7 @@ compound,work,book,line_num
 ἀμύμων,Iliad,23,522
 ἀμύμων,Iliad,24,85
 ἀμφήκης,Iliad,10,256
-ἀμφιβρότης,Iliad,2,389
+ἀμφίβροτος,Iliad,2,389
 ἀμφίβροτος,Iliad,11,32
 ἀμφίβροτος,Iliad,12,402
 ἀμφίβροτος,Iliad,20,281
@@ -312,7 +307,7 @@ compound,work,book,line_num
 ἀμφιγυήεις,Iliad,18,590
 ἀμφιγυήεις,Iliad,18,614
 ἀμφίγυος,Iliad,13,147
-ἀμφίγυος,Iliad,14,27
+ἀμφίγυος,Iliad,14,26
 ἀμφίγυος,Iliad,15,278
 ἀμφίγυος,Iliad,15,386
 ἀμφίγυος,Iliad,15,712
@@ -322,7 +317,7 @@ compound,work,book,line_num
 ἀμφίδασυς,Iliad,15,309
 Ἀμφικλῆς,Iliad,16,313
 ἀμφίκομος,Iliad,17,677
-ἀμφικύπελλον,Iliad,9,656
+ἀμφικύπελλος,Iliad,9,656
 ἀμφικύπελλος,Iliad,1,584
 ἀμφικύπελλος,Iliad,6,220
 ἀμφικύπελλος,Iliad,23,219
@@ -332,19 +327,19 @@ compound,work,book,line_num
 ἀμφικύπελλος,Iliad,23,699
 ἀμφιλύκη,Iliad,7,433
 Ἀμφίμαχος,Iliad,2,870
-Ἀμφίμαχός,Iliad,2,871
+Ἀμφίμαχος,Iliad,2,871
 ἀμφιμέλας,Iliad,1,103
 ἀμφίφαλος,Iliad,5,743
 ἀμφίφαλος,Iliad,11,41
 ἀναδέσμη,Iliad,22,469
 ἀνάεδνος,Iliad,9,288
 ἀνάεδνος,Iliad,13,366
-ἀνάεδνος ἀ/ἀν,Iliad,9,146
+ἀνάεδνος,Iliad,9,146
 ἀναιδής,Iliad,4,521
 ἀναιδής,Iliad,5,593
 ἀναιδής,Iliad,13,139
 ἀναιδής (*),Iliad,9,372
-ἀναίμων ,Iliad,5,342
+ἀναίμων,Iliad,5,342
 ἀναιμωτί,Iliad,17,497
 ἀναίτιος,Iliad,11,654
 ἀναίτιος,Iliad,13,775
@@ -353,7 +348,7 @@ compound,work,book,line_num
 ἄναλκις,Iliad,5,331
 ἄναλκις,Iliad,5,349
 ἄναλκις,Iliad,6,74
-ἄναλκις,Iliad,8,152
+ἄναλκις,Iliad,8,153
 ἄναλκις,Iliad,9,35
 ἄναλκις,Iliad,9,41
 ἄναλκις,Iliad,11,390
@@ -417,7 +412,7 @@ compound,work,book,line_num
 ἀντιάνειρα,Iliad,3,189
 ἀντιάνειρα,Iliad,6,186
 ἀντίβιος,Iliad,1,304
-ἀντίβιος,Iliad,2,377
+ἀντίβιος,Iliad,2,378
 ἀντίβιος,Iliad,3,20
 ἀντίβιος,Iliad,3,435
 ἀντίβιος,Iliad,5,220
@@ -453,7 +448,7 @@ compound,work,book,line_num
 ἀντίθεος,Iliad,23,360
 ἀντίθεος,Iliad,23,837
 ἀντίθεος,Iliad,24,257
-ἀντίθεός,Iliad,10,112
+ἀντίθεος,Iliad,10,112
 Ἄξυλος,Iliad,6,12
 ἀπάλαμνος,Iliad,5,597
 ἀπειρέσιος,Iliad,20,58
@@ -472,7 +467,6 @@ compound,work,book,line_num
 ἀπερείσιος,Iliad,24,502
 ἀπερείσιος,Iliad,24,579
 ἀπήμων,Iliad,1,415
-ἀπήμων,Iliad,1,415
 ἀπήμων,Iliad,12,80
 ἀπήμων,Iliad,13,744
 ἀπήμων,Iliad,13,748
@@ -489,7 +483,7 @@ compound,work,book,line_num
 Ἀραιθυρέα,Iliad,2,571
 ἀργικέραυνος,Iliad,19,121
 ἀργικέραυνος,Iliad,20,16
-ἀργικέραυνοσ,Iliad,22,178
+ἀργικέραυνος,Iliad,22,178
 ἀργιόδων,Iliad,9,539
 ἀργιόδων,Iliad,10,264
 ἀργιόδων,Iliad,11,292
@@ -500,13 +494,13 @@ compound,work,book,line_num
 ἀργυρόηλος,Iliad,2,45
 ἀργυρόηλος,Iliad,3,334
 ἀργυρόηλος,Iliad,3,361
-ἀργυρόηλος,Iliad,7,302
+ἀργυρόηλος,Iliad,7,303
 ἀργυρόηλος,Iliad,13,610
 ἀργυρόηλος,Iliad,14,405
 ἀργυρόηλος,Iliad,16,135
 ἀργυρόηλος,Iliad,19,372
 ἀργυρόηλος,Iliad,18,389
-ἀργυρόηλος,Iliad,23,804
+ἀργυρόηλος,Iliad,23,807
 ἀργυρόπεζα,Iliad,1,538
 ἀργυρόπεζα,Iliad,1,556
 ἀργυρόπεζα,Iliad,9,410
@@ -543,7 +537,6 @@ compound,work,book,line_num
 ἀρηΐφιλος,Iliad,3,253
 ἀρηΐφιλος,Iliad,3,307
 ἀρηΐφιλος,Iliad,3,430
-ἀρηΐφιλος,Iliad,3,430
 ἀρηΐφιλος,Iliad,3,452
 ἀρηΐφιλος,Iliad,3,457
 ἀρηΐφιλος,Iliad,4,13
@@ -568,7 +561,7 @@ compound,work,book,line_num
 Ἀστυάναξ,Iliad,6,403
 Ἀστυάναξ,Iliad,22,500
 Ἀστυάναξ,Iliad,22,506
-Ἀστύνοος,Iliad,15,456
+Ἀστύνοος,Iliad,15,455
 Ἀστύπυλος,Iliad,21,209
 ἀτάλαντος,Iliad,2,169
 ἀτάλαντος,Iliad,2,407
@@ -599,11 +592,11 @@ compound,work,book,line_num
 ἄτιμος (*),Iliad,16,90
 αὐλῶπις,Iliad,11,353
 αὐλῶπις,Iliad,13,530
-αὐλῶπιςαὐλός,Iliad,5,182
+αὐλῶπις,Iliad,5,182
 ἄϋπνος,Iliad,9,325
 αὐτῆμαρ,Iliad,1,81
 αὐτῆμαρ,Iliad,18,454
-αὐτοκασίγνηοςω,Iliad,3,238
+αὐτοκασίγνητος,Iliad,3,238
 αὐτοκασίγνητος,Iliad,2,706
 αὐτοκασίγνητος,Iliad,11,427
 αὐτοκασίγνητος,Iliad,13,534
@@ -641,7 +634,7 @@ compound,work,book,line_num
 βαθύκολπος,Iliad,24,215
 βαθύλειμος,Iliad,9,151
 βαθύλειμος,Iliad,9,293
-βαθύρροον,Iliad,21,8
+βαθύρροος,Iliad,21,8
 βαθύσχοινον,Iliad,4,383
 βαρβαρόφωνος,Iliad,2,867
 Βιάνωρ,Iliad,11,92
@@ -715,9 +708,9 @@ compound,work,book,line_num
 γλαυκῶπις,Iliad,22,446
 γλαυκῶπις,Iliad,23,769
 γλαυκῶπις,Iliad,24,26
-γλαυκῶπς,Iliad,8,373
+γλαυκῶπις,Iliad,8,373
 γλυκύθυμος,Iliad,20,467
-δαΐφρονι,Iliad,17,123
+δαΐφρων,Iliad,17,123
 δαΐφρων,Iliad,2,23
 δαΐφρων,Iliad,2,60
 δαΐφρων,Iliad,2,875
@@ -763,7 +756,6 @@ compound,work,book,line_num
 δημογέρων,Iliad,3,149
 δημογέρων,Iliad,11,372
 Δημολέων,Iliad,20,395
-διαμπερής,Iliad,12,398
 διαμπερής,Iliad,12,398
 διαμπερής,Iliad,15,70
 διαμπερής,Iliad,16,499
@@ -814,7 +806,7 @@ compound,work,book,line_num
 δολόφρων (*),Iliad,19,97
 δολόφρων (*),Iliad,19,112
 Δορυκλῆς (*),Iliad,11,489
-δουλιχοδείρος,Iliad,15,692
+δουλιχόδειρος,Iliad,15,692
 δουλιχόδειρος,Iliad,2,460
 δυσάμμορος,Iliad,22,428
 δυσάμμορος,Iliad,22,485
@@ -833,7 +825,7 @@ compound,work,book,line_num
 δυσκέλαδος,Iliad,16,357
 δυσκλεής,Iliad,2,115
 δυσκλεής,Iliad,9,22
-δυσμενέσιν,Iliad,3,51
+δυσμενής,Iliad,3,51
 δυσμενής,Iliad,5,488
 δυσμενής,Iliad,6,453
 δυσμενής,Iliad,10,40
@@ -871,7 +863,7 @@ compound,work,book,line_num
 ἐγκέφαλος,Iliad,11,97
 ἐγκέφαλος,Iliad,12,185
 ἐγκέφαλος,Iliad,16,347
-ἐγκέφαλος,Iliad,17,397
+ἐγκέφαλος,Iliad,17,297
 ἐγκέφαλος,Iliad,20,399
 ἐγχεσίμωρος,Iliad,2,692
 ἐγχεσίμωρος,Iliad,2,840
@@ -882,7 +874,7 @@ compound,work,book,line_num
 εἰλίπους,Iliad,16,488
 εἰλίπους,Iliad,21,448
 εἰλίπους,Iliad,23,166
-εἰλίποῦς,Iliad,6,424
+εἰλίπους,Iliad,6,424
 εἰναέτης,Iliad,18,400
 εἰνάνυχες,Iliad,9,470
 εἰροκόμος,Iliad,3,387
@@ -905,14 +897,14 @@ compound,work,book,line_num
 ἔκδηλος,Iliad,5,2
 Ἐλεφήνωρ,Iliad,2,540
 Ἐλεφήνωρ,Iliad,4,463
-ἑλικώπις,Iliad,1,98
-ἑλίκωψ,Iliad,1,388
+ἑλικῶπις,Iliad,1,98
+ἑλίκωψ,Iliad,1,389
 ἑλίκωψ,Iliad,3,190
 ἑλίκωψ,Iliad,3,234
 ἑλίκωψ,Iliad,16,569
 ἑλίκωψ,Iliad,17,274
 ἑλίκωψ,Iliad,24,402
-Ἑλλήσποντον,Iliad,18,150
+Ἑλλήσποντος,Iliad,18,150
 Ἑλλήσποντος,Iliad,9,360
 Ἑλλήσποντος,Iliad,2,845
 Ἑλλήσποντος,Iliad,7,86
@@ -961,7 +953,7 @@ compound,work,book,line_num
 ἐναλίγκιος,Iliad,22,410
 ἐναντίβιος,Iliad,8,168
 ἐναντίβιος,Iliad,8,255
-ἐναντίβιος,Iliad,10,450
+ἐναντίβιος,Iliad,10,451
 ἐναντίβιος,Iliad,15,179
 ἐναντίβιος,Iliad,17,490
 ἐναντίβιος,Iliad,20,85
@@ -969,7 +961,7 @@ compound,work,book,line_num
 ἐναντίβιος,Iliad,22,223
 ἐναντίβιος,Iliad,21,266
 ἐναντίβιος,Iliad,21,477
-ἐναντίος,Iliad,3,431
+ἐναντίος,Iliad,3,433
 ἐναντίος,Iliad,9,190
 ἐναντίος,Iliad,9,559
 ἐναντίος,Iliad,13,106
@@ -991,7 +983,7 @@ compound,work,book,line_num
 ἔναυλος,Iliad,21,283
 ἔναυλος,Iliad,21,312
 ἕνδεκα,Iliad,21,45
-ἑνδέκα (*),Iliad,21,156
+ἕνδεκα (*),Iliad,21,156
 ἕνδεκα (*),Iliad,24,666
 ἑνδεκάπηχυς,Iliad,6,319
 ἑνδεκάπηχυς,Iliad,8,494
@@ -1018,7 +1010,7 @@ compound,work,book,line_num
 ἔννυχος,Iliad,11,716
 ἐνόδιος,Iliad,16,260
 ἐνοπή,Iliad,3,2
-ἐνώπιος (*),Iliad,8,435
+ἐνωπή (*),Iliad,8,435
 ἐπαίτιος,Iliad,1,335
 ἐπήτριμος,Iliad,19,226
 ἐπήτριμος,Iliad,18,211
@@ -1074,7 +1066,7 @@ compound,work,book,line_num
 ἐπικρατής (*),Iliad,23,863
 ἐπιμάρτυρος,Iliad,7,76
 ἐπινεφρίδιον,Iliad,21,204
-ἐπίξυνος,Iliad,12,424
+ἐπίξυνος,Iliad,12,422
 ἐπίορκος,Iliad,3,279
 ἐπίορκος,Iliad,10,332
 ἐπίορκος,Iliad,19,260
@@ -1089,25 +1081,25 @@ compound,work,book,line_num
 ἐπισφύριος,Iliad,16,132
 ἐπισφύριος,Iliad,19,370
 ἐπισφύριος,Iliad,18,459
-ἐπίσφυρος,Iliad,11,18
+ἐπισφύριος,Iliad,11,18
 ἐπισχερώ,Iliad,11,668
 ἐπιτάρροθος,Iliad,5,808
 ἐπιτάρροθος,Iliad,11,366
 ἐπιτάρροθος,Iliad,12,180
 ἐπιτάρροθος,Iliad,17,339
-ἐπιτάρροθός,Iliad,5,828
+ἐπιτάρροθος,Iliad,5,828
 ἐπιχθόνιος,Iliad,1,266
 ἐπιχθόνιος,Iliad,1,272
 ἐπιχθόνιος,Iliad,2,553
 ἐπιχθόνιος,Iliad,4,45
 ἐπιχθόνιος,Iliad,9,558
 ἐπιχθόνιος,Iliad,24,505
-ἐπιχθὀνιος,Iliad,24,220
+ἐπιχθόνιος,Iliad,24,220
 ἐπομφάλιος,Iliad,7,267
 ἐπουράνιος,Iliad,6,129
 ἐπουράνιος,Iliad,6,131
 ἐπουράνιος,Iliad,6,527
-ἑπταβόειος,Iliad,11,545
+ἑπτάβοιος,Iliad,11,545
 ἑπτάβοιος,Iliad,7,220
 ἑπτάβοιος,Iliad,7,222
 ἑπτάβοιος,Iliad,7,245
@@ -1169,10 +1161,10 @@ compound,work,book,line_num
 Ἐριχθόνιος,Iliad,20,230
 Ἐριῶπις,Iliad,13,697
 Ἐριῶπις,Iliad,15,336
-Ἐτεοκλής (*),Iliad,4,386
+Ἐτεοκλῆς (*),Iliad,4,386
 ἑτεραλκής,Iliad,7,26
 ἑτεραλκής,Iliad,8,171
-ἑτεραλκής,Iliad,15,728
+ἑτεραλκής,Iliad,15,738
 ἑτεραλκής,Iliad,16,362
 ἑτεραλκής,Iliad,17,627
 Εὐαίμων,Iliad,2,736
@@ -1182,8 +1174,8 @@ compound,work,book,line_num
 Εὐαίμων,Iliad,11,575
 Εὐαίμων,Iliad,11,810
 Εὐαίμων (*),Iliad,5,76
-εὔβοος (*),Iliad,2,535
-εὔβοος (*),Iliad,2,536
+εὔβοιος (*),Iliad,2,535
+εὔβοιος (*),Iliad,2,536
 εὐγένειος,Iliad,15,275
 εὐγένειος,Iliad,17,109
 εὐγένειος,Iliad,18,318
@@ -1197,7 +1189,7 @@ compound,work,book,line_num
 εὔζωνος,Iliad,9,590
 εὔζωνος,Iliad,23,261
 εὔζωνος,Iliad,23,760
-ἐΰζωνος,Iliad,9,667
+εὔζωνος,Iliad,9,667
 εὐήκης,Iliad,22,319
 εὐηφενής,Iliad,11,427
 εὐηφενής,Iliad,23,81
@@ -1231,7 +1223,7 @@ compound,work,book,line_num
 εὐκνήμις,Iliad,7,311
 εὐκνήμις,Iliad,7,430
 εὐκνήμις,Iliad,11,149
-εὐκνήμις,Iliad,12,140
+εὐκνήμις,Iliad,12,141
 εὐκνήμις,Iliad,13,51
 εὐκνήμις,Iliad,13,401
 εὐκνήμις,Iliad,14,49
@@ -1239,7 +1231,7 @@ compound,work,book,line_num
 εὐκνήμις,Iliad,17,370
 εὐκνήμις,Iliad,18,151
 εὐκνήμις,Iliad,23,272
-εὐκνήμις,Iliad,23,657
+εὐκνήμις,Iliad,23,658
 εὐκνήμις,Iliad,23,721
 εὐκνήμις,Iliad,24,800
 εὔκομος,Iliad,1,36
@@ -1265,7 +1257,7 @@ compound,work,book,line_num
 εὔκυκλος,Iliad,12,426
 εὔκυκλος,Iliad,13,715
 εὔκυκλος,Iliad,14,428
-Εὔμηλος,Iliad,2,713
+Εὔμηλος,Iliad,2,714
 Εὔμηλος,Iliad,2,764
 Εὔμηλος,Iliad,23,288
 Εὔμηλος,Iliad,23,354
@@ -1276,9 +1268,9 @@ compound,work,book,line_num
 εὐμμελίης,Iliad,17,9
 εὐμμελίης,Iliad,17,23
 εὐμμελίης,Iliad,17,59
-ἐϋμμελίης,Iliad,4,47
-ἐϋμμελίης,Iliad,4,165
-ἐϋμμέλιος,Iliad,6,449
+εὐμμελίης,Iliad,4,47
+εὐμμελίης,Iliad,4,165
+εὐμμελίης,Iliad,6,449
 Εὔνευς,Iliad,23,747
 Εὔνηος,Iliad,7,468
 εὔορμος,Iliad,21,23
@@ -1293,7 +1285,7 @@ compound,work,book,line_num
 εὐπλόκαμος,Iliad,11,624
 εὐπλόκαμος,Iliad,14,6
 εὐπλόκαμος,Iliad,18,48
-εὐπλόκαμος,Iliad,22,443
+εὐπλόκαμος,Iliad,22,442
 εὐπλόκαμος,Iliad,22,449
 εὔπρυμνος,Iliad,4,248
 εὔπυργος,Iliad,7,71
@@ -1331,10 +1323,10 @@ compound,work,book,line_num
 Εὐρύπυλος,Iliad,11,822
 Εὐρύπυλος,Iliad,11,838
 Εὐρύπυλος,Iliad,12,2
-Εὐρύπυλος,Iliad,15,393
+Εὐρύπυλος,Iliad,15,392
 Εὐρύπυλος,Iliad,15,399
 Εὐρύπυλος,Iliad,16,27
-Εὐρυπύλῳ,Iliad,11,583
+Εὐρύπυλος,Iliad,11,583
 εὐρυρέεθρος,Iliad,21,141
 εὐρυσθενής,Iliad,7,455
 εὐρυσθενής,Iliad,8,201
@@ -1363,7 +1355,7 @@ compound,work,book,line_num
 εὐρύωψ,Iliad,24,331
 εὔσελμος,Iliad,2,170
 εὔσελμος,Iliad,2,358
-εὔσελμος,Iliad,2,603
+εὔσελμος,Iliad,2,613
 εὔσελμος,Iliad,7,84
 εὔσελμος,Iliad,7,419
 εὔσελμος,Iliad,9,231
@@ -1402,10 +1394,10 @@ compound,work,book,line_num
 ζείδωρος,Iliad,8,486
 ζείδωρος,Iliad,20,226
 ζυγόδεσμον,Iliad,24,270
-ζωάγρια,Iliad,18,408
+ζωάγρια,Iliad,18,407
 ἠγάθεος,Iliad,2,722
 ἠγάθεος,Iliad,6,133
-ἡδυεπὴς,Iliad,1,248
+ἡδυεπής,Iliad,1,248
 Ἠερίβοιος (*),Iliad,5,389
 ἠεροειδής,Iliad,5,770
 ἠεροειδής,Iliad,23,744
@@ -1428,7 +1420,7 @@ compound,work,book,line_num
 ἡμίονος,Iliad,24,442
 ἡμίονος,Iliad,24,471
 ἡμίονος,Iliad,24,576
-ἡμίονος,Iliad,24,691
+ἡμίονος,Iliad,24,690
 ἡμίονος,Iliad,24,697
 ἡμίονος,Iliad,24,702
 ἡμίονος,Iliad,24,782
@@ -1442,9 +1434,9 @@ compound,work,book,line_num
 ἡμιτάλαντος,Iliad,23,796
 ἡμιτελής,Iliad,2,701
 ἠπιόδωρος,Iliad,6,251
-Ἡρακλέης (*),Iliad,2,659
-Ἡρακλέης (*),Iliad,2,666
-Ἡρακλέης (*),Iliad,2,679
+Ἡρακλῆς (*),Iliad,2,658
+Ἡρακλῆς (*),Iliad,2,666
+Ἡρακλῆς (*),Iliad,2,679
 Ἡρακλῆς,Iliad,14,266
 Ἡρακλῆς,Iliad,14,324
 Ἡρακλῆς,Iliad,15,25
@@ -1494,7 +1486,7 @@ compound,work,book,line_num
 Ἰλιονεύς,Iliad,14,492
 Ἰλιονεύς,Iliad,14,501
 ἰοειδής,Iliad,11,298
-ἰόμωροι,Iliad,4,242
+ἰόμωρος,Iliad,4,242
 ἰόμωρος,Iliad,14,479
 ἰοχέαιρα,Iliad,5,53
 ἰοχέαιρα,Iliad,5,447
@@ -1512,7 +1504,7 @@ compound,work,book,line_num
 ἱπποδασύς,Iliad,13,614
 ἱπποδασύς,Iliad,13,714
 ἱπποδασύς,Iliad,15,535
-ἱππόδασυς,Iliad,17,295
+ἱπποδασύς,Iliad,17,295
 ἱπποκέλευθος,Iliad,16,126
 ἱπποκέλευθος,Iliad,16,584
 ἱπποκέλευθος,Iliad,16,839
@@ -1521,14 +1513,14 @@ compound,work,book,line_num
 ἱππόκομος,Iliad,16,216
 ἱππόκομος,Iliad,16,338
 ἱππόκομος,Iliad,16,797
-ἱπποκορυστής,Iliad,10,432
+ἱπποκορυστής,Iliad,10,431
 Ἱππόνοος,Iliad,11,303
 ἵππουρις,Iliad,3,337
 ἵππουρις,Iliad,6,495
 ἵππουρις,Iliad,15,481
 ἵππουρις,Iliad,19,382
 Ἴσανδρος,Iliad,6,203
-Ἴσανδρός,Iliad,6,197
+Ἴσανδρος,Iliad,6,197
 ἰσόθεος,Iliad,2,565
 ἰσόθεος,Iliad,3,310
 ἰσόθεος,Iliad,4,212
@@ -1555,7 +1547,7 @@ compound,work,book,line_num
 καλλιγύναιξ,Iliad,3,75
 καλλιγύναιξ,Iliad,3,258
 καλλιγύναιξ,Iliad,9,447
-καλλίζωνη,Iliad,24,698
+καλλίζωνος,Iliad,24,698
 καλλίζωνος,Iliad,7,139
 καλλίθριξ,Iliad,5,323
 καλλίθριξ,Iliad,8,348
@@ -1588,21 +1580,21 @@ compound,work,book,line_num
 καλλιπάρῃος,Iliad,19,246
 καλλιπάρῃος,Iliad,24,607
 καλλιπάρῃος,Iliad,24,676
-καλλιπλόκαμος,Iliad,18,408
+καλλιπλόκαμος,Iliad,18,407
 καλλιπλόκαμος,Iliad,20,207
-καλλιπλόκαμος ,Iliad,14,326
-καλλιπλοκάμῳ,Iliad,18,592
+καλλιπλόκαμος,Iliad,14,326
+καλλιπλόκαμος,Iliad,18,592
 καλλίσφυρος,Iliad,9,557
 καλλίσφυρος,Iliad,9,560
 καλλίσφυρος,Iliad,14,319
 καρτερόθυμος,Iliad,5,277
 καρτερόθυμος,Iliad,13,350
 καρτερόθυμος,Iliad,14,512
-καρχαροδών,Iliad,13,198
+καρχαρόδων,Iliad,13,198
 καρχαρόδων,Iliad,10,360
-κασιγνήτος,Iliad,3,333
+κασίγνητος,Iliad,3,333
 κασίγνητος,Iliad,6,102
-Κασσάνδρα,Iliad,13,366
+Κασσάνδρη,Iliad,13,366
 καταθύμιος,Iliad,10,383
 καταθύμιος,Iliad,17,201
 κατακαίριος,Iliad,11,439
@@ -1629,8 +1621,8 @@ compound,work,book,line_num
 Κλεοπάτρα,Iliad,9,556
 κλυτόπωλος,Iliad,5,654
 κλυτόπωλος,Iliad,11,445
-κλυτόπωλος,Iliad,16,615
-κλυτοτέχνη,Iliad,18,143
+κλυτόπωλος,Iliad,16,625
+κλυτοτέχνης,Iliad,18,143
 κλυτοτέχνης,Iliad,1,571
 κλυτοτέχνης,Iliad,18,391
 κλυτότοξος,Iliad,4,101
@@ -1674,7 +1666,7 @@ compound,work,book,line_num
 κορυθαίολος,Iliad,20,430
 κορυθαίολος,Iliad,22,232
 κορυθαίολος,Iliad,22,249
-κορυθαίολος,Iliad,22,336
+κορυθαίολος,Iliad,22,337
 κορυθαίολος,Iliad,22,355
 κορυθαίολος,Iliad,22,471
 κραταιγύαλος,Iliad,19,361
@@ -1692,7 +1684,7 @@ compound,work,book,line_num
 κυανόπρῳρος,Iliad,15,693
 κυανόπρῳρος,Iliad,23,852
 κυανόπρῳρος,Iliad,23,878
-κυανοχαίης,Iliad,20,224
+κυανοχαίτης,Iliad,20,224
 κυανοχαίτης,Iliad,13,563
 κυανοχαίτης,Iliad,14,390
 κυανοχαίτης,Iliad,15,174
@@ -1783,7 +1775,7 @@ compound,work,book,line_num
 μεγάθυμος,Iliad,11,459
 μεγάθυμος,Iliad,11,732
 μεγάθυμος,Iliad,11,744
-μεγάθυμος,Iliad,12,374
+μεγάθυμος,Iliad,12,373
 μεγάθυμος,Iliad,12,379
 μεγάθυμος,Iliad,13,400
 μεγάθυμος,Iliad,13,456
@@ -1801,7 +1793,7 @@ compound,work,book,line_num
 μεγάθυμος,Iliad,16,818
 μεγάθυμος,Iliad,19,75
 μεγάθυμος,Iliad,17,214
-μεγάθυμος,Iliad,17,302
+μεγάθυμος,Iliad,17,303
 μεγάθυμος,Iliad,17,306
 μεγάθυμος,Iliad,17,420
 μεγάθυμος,Iliad,17,602
@@ -1844,7 +1836,7 @@ compound,work,book,line_num
 μεγαλήτωρ,Iliad,19,278
 μεγαλήτωρ,Iliad,17,90
 μεγαλήτωρ,Iliad,17,166
-μεγαλήτωρ,Iliad,17,399
+μεγαλήτωρ,Iliad,17,299
 μεγαλήτωρ,Iliad,17,626
 μεγαλήτωρ,Iliad,18,5
 μεγαλήτωρ,Iliad,20,175
@@ -1891,7 +1883,7 @@ compound,work,book,line_num
 Μέροψ,Iliad,11,329
 μέροψ,Iliad,18,490
 μέροψ,Iliad,20,217
-μέρωψ,Iliad,9,340
+μέροψ,Iliad,9,340
 μεσαιπόλιος,Iliad,13,361
 μέσσαυλος,Iliad,24,29
 μετάγγελος,Iliad,15,144
@@ -1945,7 +1937,7 @@ compound,work,book,line_num
 μῶνυξ,Iliad,16,712
 μῶνυξ,Iliad,17,699
 μῶνυξ,Iliad,20,498
-μῶνυξ,Iliad,22,161
+μῶνυξ,Iliad,22,162
 μῶνυξ,Iliad,21,132
 μῶνυξ,Iliad,21,521
 μῶνυξ,Iliad,23,7
@@ -1972,9 +1964,9 @@ compound,work,book,line_num
 Ὀθρυονεύς,Iliad,13,374
 Ὀθρυονεύς,Iliad,13,772
 οἰνοβαρής,Iliad,1,225
-οἰνόπεδον,Iliad,9,579
-οἴνοψ,Iliad,7,88
-οἶνοψ,Iliad,2,603
+οἰνόπεδος,Iliad,9,579
+οἶνοψ,Iliad,7,88
+οἶνοψ,Iliad,2,613
 ὀκτάκνημος,Iliad,5,723
 ὀλβιόδαιμος,Iliad,3,182
 ὀλοόφρων,Iliad,2,723
@@ -2005,7 +1997,7 @@ compound,work,book,line_num
 πάμπαν,Iliad,19,342
 πάμπαν,Iliad,20,108
 πάμπαν,Iliad,20,376
-παμποίκιλος,Iliad,6,189
+παμποίκιλος,Iliad,6,289
 πάμπρωτος,Iliad,7,324
 πάμπρωτος,Iliad,9,93
 πάναγρος,Iliad,5,487
@@ -2015,7 +2007,7 @@ compound,work,book,line_num
 παναίολος,Iliad,10,77
 παναίολος,Iliad,11,236
 παναίολος,Iliad,11,374
-παναίολος,Iliad,13,512
+παναίολος,Iliad,13,552
 πανάποτμος,Iliad,24,255
 πανάποτμος,Iliad,24,493
 παναφῆλιξ,Iliad,22,490
@@ -2145,7 +2137,7 @@ compound,work,book,line_num
 Πατροκλῆς (*),Iliad,19,283
 Πατροκλῆς (*),Iliad,19,287
 Πατροκλῆς (*),Iliad,19,302
-Πατροκλῆς (*),Iliad,19,402
+Πατροκλῆς (*),Iliad,19,403
 Πατροκλῆς (*),Iliad,19,412
 Πατροκλῆς (*),Iliad,17,2
 Πατροκλῆς (*),Iliad,17,6
@@ -2158,7 +2150,7 @@ compound,work,book,line_num
 Πατροκλῆς (*),Iliad,17,125
 Πατροκλῆς (*),Iliad,17,137
 Πατροκλῆς (*),Iliad,17,159
-Πατροκλῆς (*),Iliad,17,183
+Πατροκλῆς (*),Iliad,17,182
 Πατροκλῆς (*),Iliad,17,187
 Πατροκλῆς (*),Iliad,17,229
 Πατροκλῆς (*),Iliad,17,240
@@ -2197,7 +2189,7 @@ compound,work,book,line_num
 Πατροκλῆς (*),Iliad,21,28
 Πατροκλῆς (*),Iliad,21,134
 Πατροκλῆς (*),Iliad,23,9
-Πατροκλῆς (*),Iliad,23,18
+Πατροκλῆς (*),Iliad,23,19
 Πατροκλῆς (*),Iliad,23,45
 Πατροκλῆς (*),Iliad,23,65
 Πατροκλῆς (*),Iliad,23,105
@@ -2304,14 +2296,14 @@ compound,work,book,line_num
 ποδώκης,Iliad,23,793
 ποδώκης,Iliad,24,458
 ποδώκης (*),Iliad,2,792
-ποδώκως,Iliad,23,28
+ποδώκης,Iliad,23,28
 πολιοκρόταφος,Iliad,8,518
 Πολυαίμων (*),Iliad,8,276
 πολύαινος,Iliad,9,673
 πολύαινος,Iliad,10,544
 πολύαινος,Iliad,11,430
 πολύαρνι,Iliad,2,106
-Πόλυβ-,Iliad,11,59
+Πόλυβος,Iliad,11,59
 πολύβενθος,Iliad,1,432
 πολύβουλος,Iliad,5,260
 πολυβούτης,Iliad,9,154
@@ -2352,9 +2344,9 @@ compound,work,book,line_num
 πολυκλήϊς,Iliad,2,175
 πολυκλήϊς,Iliad,7,88
 πολυκλήϊς,Iliad,8,239
-πολύκληϊς,Iliad,13,742
-πολύκληϊς,Iliad,15,63
-πολύκληϊς,Iliad,23,248
+πολυκλήϊς,Iliad,13,742
+πολυκλήϊς,Iliad,15,63
+πολυκλήϊς,Iliad,23,248
 πολύκνημος,Iliad,2,497
 πολυκοίρανος (*),Iliad,2,204
 πολυλήϊος,Iliad,5,613
@@ -2435,7 +2427,7 @@ compound,work,book,line_num
 πολύχρυσος,Iliad,18,289
 πρόδομος,Iliad,9,473
 πρόδομος,Iliad,24,673
-προθελύμνος,Iliad,10,15
+προθέλυμνος,Iliad,10,15
 προθέλυμνος,Iliad,9,541
 Προθοήνωρ,Iliad,2,495
 Προθοήνωρ,Iliad,14,450
@@ -2468,9 +2460,9 @@ compound,work,book,line_num
 πρόφρων,Iliad,17,353
 πρόφρων,Iliad,22,184
 πρόφρων,Iliad,22,303
-πρόφρων,Iliad,23,646
+πρόφρων,Iliad,23,647
 πρόφρων,Iliad,24,140
-προφρων (*),Iliad,6,173
+πρόφρων (*),Iliad,6,173
 πρόφρων (*),Iliad,5,810
 πρόφρων (*),Iliad,5,816
 πρόφρων (*),Iliad,7,160
@@ -2480,7 +2472,7 @@ compound,work,book,line_num
 Πρωτεσίλαος,Iliad,13,681
 Πρωτεσίλαος,Iliad,15,705
 Πρωτεσίλαος,Iliad,16,286
-πυράγρα,Iliad,18,479
+πυράγρα,Iliad,18,477
 Πυραίχμης,Iliad,2,848
 Πυραίχμης,Iliad,16,287
 ῥοδοδάκτυλος,Iliad,1,477
@@ -2489,7 +2481,7 @@ compound,work,book,line_num
 ῥοδοδάκτυλος,Iliad,23,109
 ῥοδοδάκτυλος,Iliad,24,788
 σαόφρων,Iliad,21,462
-στεινωπός,Iliad,7,142
+στεινωπός,Iliad,7,143
 Ταλαιμένης,Iliad,2,865
 ταναήκης,Iliad,7,77
 ταναήκης,Iliad,23,118
@@ -2524,7 +2516,7 @@ compound,work,book,line_num
 τρίπους,Iliad,18,346
 τρίπους,Iliad,18,348
 τρίπους,Iliad,18,373
-τρίπους,Iliad,22,444
+τρίπους,Iliad,22,443
 τρίπους,Iliad,23,40
 τρίπους,Iliad,23,259
 τρίπους,Iliad,23,264
@@ -2532,8 +2524,8 @@ compound,work,book,line_num
 τρίπους,Iliad,23,513
 τρίπους,Iliad,23,718
 τρίπους,Iliad,24,233
-τρίποῦς,Iliad,9,122
-τρίποῦς,Iliad,9,264
+τρίπους,Iliad,9,122
+τρίπους,Iliad,9,264
 τρισχίλιαι,Iliad,20,221
 ὑπασπίδιος,Iliad,13,158
 ὑπασπίδιος,Iliad,13,807
@@ -2570,7 +2562,7 @@ compound,work,book,line_num
 ὑπερμενής,Iliad,11,727
 ὑπερμενής,Iliad,13,226
 ὑπερμενής,Iliad,14,69
-ὑπερμενἠς,Iliad,17,362
+ὑπερμενής,Iliad,17,362
 ὑπέροπλος,Iliad,15,185
 ὑπέροπλος,Iliad,17,170
 ὑπέροπλος (*),Iliad,1,205
@@ -2591,7 +2583,7 @@ compound,work,book,line_num
 ὑπουράνιος,Iliad,17,675
 ὑπόψιος,Iliad,3,42
 ὑπώπιον,Iliad,12,463
-ὑπωρής (*),Iliad,20,218
+ὕπωρος (*),Iliad,20,218
 ὑπωρόφιος,Iliad,9,640
 ὑφηνίοχος,Iliad,6,19
 Ὑψήνωρ,Iliad,5,76
@@ -2613,9 +2605,9 @@ compound,work,book,line_num
 χαλκεοθώρηξ,Iliad,4,448
 χαλκεοθώρηξ,Iliad,8,62
 χαλκεόφωνος,Iliad,5,785
-χαλκοβαρής,Iliad,15,463
-χαλκοβαρής (*),Iliad,22,329
-χαλκόβαρυς,Iliad,11,96
+χαλκοβαρής,Iliad,15,465
+χαλκοβαρής (*),Iliad,22,328
+χαλκοβαρής,Iliad,11,96
 χαλκογλώχις,Iliad,22,225
 χαλκοκνήμις,Iliad,7,41
 χαλκοπάρῃος,Iliad,12,183
@@ -2654,7 +2646,7 @@ compound,work,book,line_num
 χαλκοχίτων,Iliad,18,105
 χαλκοχίτων,Iliad,23,575
 χαλκοχίτων,Iliad,24,225
-χαλκοχίτωνες,Iliad,11,694
+χαλκοχίτων,Iliad,11,694
 Χαλκώδων (*),Iliad,2,541
 χρυσάμπυξ,Iliad,5,358
 χρυσάμπυξ,Iliad,5,363
@@ -2662,7 +2654,7 @@ compound,work,book,line_num
 χρυσάμπυξ,Iliad,8,382
 χρυσαόρος,Iliad,5,509
 χρυσάωρ,Iliad,15,256
-χρυσηλάκατος,Iliad,16,182
+χρυσηλάκατος,Iliad,16,183
 χρυσηλάκατος,Iliad,20,70
 Χρυσόθεμις,Iliad,9,145
 Χρυσόθεμις,Iliad,9,287
@@ -2712,7 +2704,7 @@ compound,work,book,line_num
 Πολυδέκτης,Catalogue of Women,8,1
 φιλοπτόλεμος,Catalogue of Women,9,1
 ἱππιοχάρμη,Catalogue of Women,9,2
-θεμιστοπόλοις,Catalogue of Women,10,1
+θεμιστοπόλος,Catalogue of Women,10,1
 αἰολόμητις,Catalogue of Women,10,2
 ἄδικος,Catalogue of Women,10,3
 Περιήρης,Catalogue of Women,10,3
@@ -2796,14 +2788,13 @@ compound,work,book,line_num
 Δηϊάνειρα,Catalogue of Women,25,17
 ἐπίφρων,Catalogue of Women,25,17
 εὔκομος,Catalogue of Women,25,17
-ἠύκομος,Catalogue of Women,25,17
 Ἡρακλῆς (*),Catalogue of Women,25,18
 Κτήσιππος,Catalogue of Women,25,19
 Ἀμφιτρύων (*),Catalogue of Women,25,23
 Ἡρακλῆς (*),Catalogue of Women,25,23
 πτολίπορθος,Catalogue of Women,25,23
 πολύστονος,Catalogue of Women,25,25
-ἄγηρος,Catalogue of Women,25,28
+ἀγήρως (*),Catalogue of Women,25,28
 ἀθάνατος,Catalogue of Women,25,28
 καλλίσφυρος,Catalogue of Women,25,28
 χρυσοπέδιλος,Catalogue of Women,25,29
@@ -2845,7 +2836,7 @@ compound,work,book,line_num
 Ἴφιτος (*),Catalogue of Women,26,30
 ἀντίθεος,Catalogue of Women,26,30b
 Ἴφιτος (*),Catalogue of Women,26,30b
-Ναυβολος (*),Catalogue of Women,26,31a
+Ναύβολος (*),Catalogue of Women,26,31a
 Ἀμφιτρύων (*),Catalogue of Women,26,33
 ἱππόδαμος,Catalogue of Women,26,35
 μῶνυξ,Catalogue of Women,30,4
@@ -2911,17 +2902,17 @@ compound,work,book,line_num
 ἀεικής,Catalogue of Women,37,4
 αὐτοκασίγνητος,Catalogue of Women,37,5
 ἀμύμων,Catalogue of Women,37,7
-ἠύκομος,Catalogue of Women,37,8
+εὔκομος,Catalogue of Women,37,8
 ἱππόδαμος,Catalogue of Women,37,13
 Μελάμπους,Catalogue of Women,37,13
 εὐρύχορος,Catalogue of Women,37,17
-ἠύκομος,Catalogue of Women,37,21
+εὔκομος,Catalogue of Women,37,21
 πασίδικος (*),Catalogue of Women,37,22
 εὐστέφανος,Catalogue of Women,43a,1
 πολύμηλος,Catalogue of Women,43a,1
 ἀντίθεος,Catalogue of Women,43a,2
-Ἐρυσίχθονος,Catalogue of Women,43a,2
-Τριοπίδαο,Catalogue of Women,43a,3
+Ἐρυσίχθων,Catalogue of Women,43a,2
+Τριοπίδης,Catalogue of Women,43a,3
 εὐπλόκαμος,Catalogue of Women,43a,4
 ἐπώνυμος,Catalogue of Women,43a,5
 ἅπας,Catalogue of Women,43a,7
@@ -2967,12 +2958,12 @@ compound,work,book,line_num
 μητιέτης (*),Catalogue of Women,54a,11
 Κύκλωψ,Catalogue of Women,55,3
 εὐμμελίης,Catalogue of Women,58,8
-Δηϊονῆος,Catalogue of Women,58,9
+Δηϊονεύς,Catalogue of Women,58,9
 μεγάθυμος,Catalogue of Women,58,9
 Πανοπεύς,Catalogue of Women,58,10
 ὑπέρθυμος,Catalogue of Women,58,10
 ἀθάνατος,Catalogue of Women,58,19
-πολυβότρυος,Catalogue of Women,59,3
+πολύβοτρυς,Catalogue of Women,59,3
 ἀδμής,Catalogue of Women,59,4
 ἀκοίτης (*),Catalogue of Women,59,17
 ἀΐδηλον,Catalogue of Women,60,2
@@ -3043,7 +3034,7 @@ compound,work,book,line_num
 ἄνυδρος,Catalogue of Women,128,2
 εὔυδρος,Catalogue of Women,128,2
 ἀμύμων,Catalogue of Women,129,3
-εὐκτιτος,Catalogue of Women,129,10
+εὔκτιτος,Catalogue of Women,129,10
 εὐρύδικος (*),Catalogue of Women,129,12
 καλλιπάρῃος,Catalogue of Women,129,13
 καλλίσφυρος,Catalogue of Women,129,14
@@ -3063,7 +3054,7 @@ compound,work,book,line_num
 ἀπείρων,Catalogue of Women,133,2
 ἀνδρομέδων (*),Catalogue of Women,135,6
 Σθένελος,Catalogue of Women,135,7
-τηλεβόας,Catalogue of Women,135,10
+Τηλεβόαι,Catalogue of Women,135,10
 Ἀμφιτρύων,Catalogue of Women,135,11
 μεγασθενής,Catalogue of Women,136,1
 ἐπήρατος,Catalogue of Women,136,2
@@ -3095,7 +3086,7 @@ compound,work,book,line_num
 ἄφθιτος,Catalogue of Women,141,26
 ἀνδροφόνος,Catalogue of Women,141,29
 περικτίονες,Catalogue of Women,144,2
-Ἀνδρόγεων-,Catalogue of Women,145,9
+Ἀνδρόγεως,Catalogue of Women,145,9
 πολύκλυστος,Catalogue of Women,145,10
 Εὐρυγύης,Catalogue of Women,146,1
 κατουδαῖος,Catalogue of Women,150,9
@@ -3158,13 +3149,13 @@ compound,work,book,line_num
 ἀκοίτης,Catalogue of Women,176,6
 Μενέλαος,Catalogue of Women,176,7
 κελαινεφής,Catalogue of Women,177,6
-Δημήτρ,Catalogue of Women,177,9
+Δημήτηρ,Catalogue of Women,177,9
 πολύφορβος,Catalogue of Women,177,9
-Δημήτρ,Catalogue of Women,177,12
+Δημήτηρ,Catalogue of Women,177,12
 Ἐριχθόνιος,Catalogue of Women,177,14
 πυροφόρος,Catalogue of Women,180,3
 μηλόβοτος,Catalogue of Women,180,4
-Ἠλεκτρύωνος,Catalogue of Women,180,5
+Ἠλεκτρύων,Catalogue of Women,180,5
 δαΐφρων,Catalogue of Women,180,6
 καλλιπλόκαμος,Catalogue of Women,180,7
 Πανδίων (*),Catalogue of Women,180,12
@@ -3196,7 +3187,7 @@ compound,work,book,line_num
 Πολυνείκης,Catalogue of Women,193,7
 θέσφατος,Catalogue of Women,193,8
 βαθυδίνης,Catalogue of Women,193,9
-Ἠλεκτρύωνος,Catalogue of Women,193,10
+Ἠλεκτρύων,Catalogue of Women,193,10
 λυσίδικος (*),Catalogue of Women,193,11
 περικαλλής,Catalogue of Women,193,11
 Γοργοφόνος,Catalogue of Women,193,13
@@ -3206,10 +3197,9 @@ compound,work,book,line_num
 εὐρύβιος (*),Catalogue of Women,193,15
 ναυσικλυτός,Catalogue of Women,193,16
 εἰλίπους,Catalogue of Women,193,17
-Ἠλεκτρύωνος,Catalogue of Women,193,20
+Ἠλεκτρύων,Catalogue of Women,193,20
 λυσίδικος (*),Catalogue of Women,193,20
 κελαινεφής,Catalogue of Women,193,22
-κεσαινεφής,Catalogue of Women,193,22
 εὔκομος,Catalogue of Women,195,2
 καλλίσφυρος,Catalogue of Women,195,3
 ἀκοίτης (*),Catalogue of Women,195,4
@@ -3238,7 +3228,7 @@ compound,work,book,line_num
 εἰλίπους,Catalogue of Women,198,11
 ἀθλοφόρος (*),Catalogue of Women,199,1
 ἱππόδαμος,Catalogue of Women,199,1
-Πολυδεικής,Catalogue of Women,199,1
+Πολυδεύκης,Catalogue of Women,199,1
 εὔκομος,Catalogue of Women,199,2
 ἔξοχος,Catalogue of Women,199,4
 Ἰφικλῆς (*),Catalogue of Women,199,5
@@ -3246,7 +3236,7 @@ compound,work,book,line_num
 Πρωτεσίλαος,Catalogue of Women,199,6
 ὑπερήνωρ (*),Catalogue of Women,199,6
 δαΐφρων,Catalogue of Women,199,8
-ἠύκομος,Catalogue of Women,200,2
+εὔκομος,Catalogue of Women,200,2
 Μενεσθένης (*),Catalogue of Women,200,3
 τρίπους,Catalogue of Women,200,5
 ἀκοίτης (*),Catalogue of Women,200,7
@@ -3263,7 +3253,7 @@ compound,work,book,line_num
 εὔκομος,Catalogue of Women,204,55
 ἰδομενής (*),Catalogue of Women,204,56
 ἀγάκλειτος,Catalogue of Women,204,57
-μετάγγελλον,Catalogue of Women,204,58
+μετάγγελος,Catalogue of Women,204,58
 πολυκλήϊς,Catalogue of Women,204,59
 δαΐφρων,Catalogue of Women,204,61
 εὐώλενος,Catalogue of Women,204,81
@@ -3286,7 +3276,7 @@ compound,work,book,line_num
 ἀθάνατος,Catalogue of Women,204,104
 καταθνητός,Catalogue of Women,204,112
 νεφεληγερέτα,Catalogue of Women,204,115
-ἐρισθενένος,Catalogue of Women,204,123
+ἐρισθενής,Catalogue of Women,204,123
 ἄτριχος,Catalogue of Women,204,129
 δαφοινός,Catalogue of Women,204,136
 αὐτόχυτος,Catalogue of Women,204,140
@@ -3296,13 +3286,13 @@ compound,work,book,line_num
 βαθύζωνος,Catalogue of Women,205,5
 ἀμφιέλισσος (*),Catalogue of Women,205,6
 ποντοπόρος,Catalogue of Women,205,7
-ἀδόκητα,Catalogue of Women,209,2
+ἀδόκητος,Catalogue of Women,209,2
 περικλυτός,Catalogue of Women,209,3
 ὀρεσκῷος,Catalogue of Women,209,5
 εὐρύχορος,Catalogue of Women,211,2
 ἀθάνατος,Catalogue of Women,211,3
 ἅπας,Catalogue of Women,211,4
-εὐκτιτος,Catalogue of Women,211,5
+εὔκτιτος,Catalogue of Women,211,5
 ἅπας,Catalogue of Women,211,6
 εὐρύωψ,Catalogue of Women,211,8
 ταναήκης,Catalogue of Women,212b,3
@@ -3314,14 +3304,14 @@ compound,work,book,line_num
 πολύκαστος (*),Catalogue of Women,221,1
 Τηλέμαχος,Catalogue of Women,221,1
 Περσέπολις,Catalogue of Women,221,3
-Εὐμόλπος,Catalogue of Women,227,1
+Εὔμολπος,Catalogue of Women,227,1
 Ἱππόθοος,Catalogue of Women,227,1
 μεγάθυμος,Catalogue of Women,227,1
 ἱππηλάτης,Catalogue of Women,228,1
 ἀγάννιφος,Catalogue of Women,229,6
 ἀκηδής,Catalogue of Women,229,7
 ἀπήμων (*),Catalogue of Women,229,7
-ἄγηρος,Catalogue of Women,229,8
+ἀγήρως (*),Catalogue of Women,229,8
 ἀθάνατος,Catalogue of Women,229,8
 χρυσοπέδιλος,Catalogue of Women,229,9
 λευκώλενος,Catalogue of Women,229,10
@@ -3370,8 +3360,7 @@ compound,work,book,line_num
 ὁμοπάτριος,Descent of Peirithous,280,18
 Δημήτηρ,Descent of Peirithous,280,20
 εὔκομος,Descent of Peirithous,280,20
-ἠύκομος,Descent of Peirithous,280,20
-Φερσεφόνῃ,Descent of Peirithous,280,20
+περσεφόνος (*),Descent of Peirithous,280,20
 κασίγνητος,Descent of Peirithous,280,21
 ὁμοπάτριος (*),Descent of Peirithous,280,21
 βουληφόρος,Descent of Peirithous,280,26
@@ -3406,31 +3395,31 @@ compound,work,book,line_num
 δυσείμων,"Hesiod, spurious fragments",372,2
 ἰχθυβόλος (*),"Hesiod, spurious fragments",372,2
 ταριχόπλεως,"Hesiod, spurious fragments",372,3
-ὑπόγαστρα,"Hesiod, spurious fragments",372,3
+ὑπόγαστρον,"Hesiod, spurious fragments",372,3
 ἀκλεής,"Hesiod, spurious fragments",372,5
 ὀξύρρυγχος,"Hesiod, spurious fragments",372,5
 Ἀλέξανδρος (*),"Hesiod, spurious fragments",372,6
-εὐχόρτος,"Hesiod, spurious fragments",372,8
+εὔχορτος,"Hesiod, spurious fragments",372,8
 Ἡσίοδος,"Hesiod, spurious fragments",379,4
 ἰοειδής,"Hesiod, spurious fragments",380,1
 αἱμόρροος,"Hesiod, spurious fragments",381,1
 ὑπερβασία,"Hesiod, spurious fragments",386,1
 πολυώνυμος,"Hesiod, spurious fragments",388,1
 κυκλοτερής,"Hesiod, spurious fragments",392,1
-Δημήτρ,"Hesiod, spurious fragments",401,2
+Δημήτηρ,"Hesiod, spurious fragments",401,2
 χρυσοπέδιλος,"Hesiod, spurious fragments",401,2
 ἀγχίαλος,"Hesiod, spurious fragments",405,1
 βαθυδίνης,Homeric Hymns,1,3
 τερπικέραυνος,Homeric Hymns,1,4
 λευκώλενος,Homeric Hymns,1,7
-τριετήρ,Homeric Hymns,1,11
+τριετηρίς,Homeric Hymns,1,11
 ἑκατόμβοιος (*),Homeric Hymns,1,12
 ἄμβροτος (*),Homeric Hymns,1,14
 ἀθάνατος,Homeric Hymns,1,15
 μητιέτης (*),Homeric Hymns,1,16
 γυναιμανής,Homeric Hymns,1,17
-Δημήτρ,Homeric Hymns,2,1
-ἠύκομος,Homeric Hymns,2,1
+Δημήτηρ,Homeric Hymns,2,1
+εὔκομος,Homeric Hymns,2,1
 τανύσφυρος,Homeric Hymns,2,2
 βαρύκτυπος,Homeric Hymns,2,3
 εὐρύωψ,Homeric Hymns,2,3
@@ -3438,7 +3427,7 @@ compound,work,book,line_num
 Δημήτηρ,Homeric Hymns,2,4
 χρυσαόρος,Homeric Hymns,2,4
 βαθύκολπος,Homeric Hymns,2,5
-καλυκώπις,Homeric Hymns,2,8
+καλυκῶπις,Homeric Hymns,2,8
 Πολυδέκτης,Homeric Hymns,2,9
 ἀθάνατος,Homeric Hymns,2,11
 εὐρυάγυια,Homeric Hymns,2,16
@@ -3467,18 +3456,17 @@ compound,work,book,line_num
 ἡδύποτος,Homeric Hymns,2,49
 ἀγλαόδωρος,Homeric Hymns,2,54
 Δημήτηρ,Homeric Hymns,2,54
-ὡρηφόρε,Homeric Hymns,2,54
+ὡρηφόρος,Homeric Hymns,2,54
 περσεφόνος (*),Homeric Hymns,2,56
 νημερτής,Homeric Hymns,2,58
-ἠύκομος,Homeric Hymns,2,60
+εὔκομος,Homeric Hymns,2,60
 προπάροιθεν,Homeric Hymns,2,63
 ἀτρύγετος,Homeric Hymns,2,67
-καταδερκής,Homeric Hymns,2,70
 νημερτής,Homeric Hymns,2,71
 ἀέκων,Homeric Hymns,2,72
 Ὑπερίων (*),Homeric Hymns,2,74
 Δημήτηρ,Homeric Hymns,2,75
-ἠύκομος,Homeric Hymns,2,75
+εὔκομος,Homeric Hymns,2,75
 τανύσφυρος,Homeric Hymns,2,77
 ἀθάνατος,Homeric Hymns,2,78
 νεφεληγερέτα,Homeric Hymns,2,78
@@ -3510,7 +3498,7 @@ compound,work,book,line_num
 πρόφρων,Homeric Hymns,2,138
 -αφῆλιξ,Homeric Hymns,2,140
 πρόφρων,Homeric Hymns,2,140
-νεογνὸν,Homeric Hymns,2,141
+νεογνός,Homeric Hymns,2,141
 εὔπηκτος,Homeric Hymns,2,143
 ἀδμής,Homeric Hymns,2,145
 Καλλιδίκη,Homeric Hymns,2,146
@@ -3519,7 +3507,7 @@ compound,work,book,line_num
 πυκιμηδής,Homeric Hymns,2,153
 Τριπτόλεμος,Homeric Hymns,2,153
 ἀμύμων,Homeric Hymns,2,154
-Εὐμόλπος,Homeric Hymns,2,154
+Εὔμολπος,Homeric Hymns,2,154
 πολύξενος,Homeric Hymns,2,154
 ἀγήνωρ,Homeric Hymns,2,155
 ἄλοχος,Homeric Hymns,2,156
@@ -3551,8 +3539,8 @@ compound,work,book,line_num
 Δημήτηρ,Homeric Hymns,2,224
 εὐστέφανος,Homeric Hymns,2,224
 πρόφρων,Homeric Hymns,2,226
-κακοφραδίῃσι,Homeric Hymns,2,227
-ἀντιτόμος,Homeric Hymns,2,229
+κακοφραδής (*),Homeric Hymns,2,227
+ἀντίτομος,Homeric Hymns,2,229
 ὑλοτόμος,Homeric Hymns,2,229
 πολυπήμων (*),Homeric Hymns,2,230
 θυώδης,Homeric Hymns,2,231
@@ -3588,13 +3576,13 @@ compound,work,book,line_num
 τιμάοχος,Homeric Hymns,2,268
 ἀθάνατος,Homeric Hymns,2,269
 καλλίχορος,Homeric Hymns,2,272
-εὐαγέως,Homeric Hymns,2,274
+εὐαγής,Homeric Hymns,2,274
 ἀθάνατος,Homeric Hymns,2,278
 ἄφθογγος,Homeric Hymns,2,282
 δάπεδον,Homeric Hymns,2,283
 τηλύγετος,Homeric Hymns,2,283
 κασίγνητος,Homeric Hymns,2,284
-εὐστρωτός,Homeric Hymns,2,285
+εὔστρωτος,Homeric Hymns,2,285
 θυώδης,Homeric Hymns,2,288
 παννύχιος,Homeric Hymns,2,292
 εὐρύβιος (*),Homeric Hymns,2,294
@@ -3603,7 +3591,7 @@ compound,work,book,line_num
 καλλιστέφανος,Homeric Hymns,2,295
 πολυπείρων,Homeric Hymns,2,296
 Δημήτηρ,Homeric Hymns,2,297
-ἠύκομος,Homeric Hymns,2,297
+εὔκομος,Homeric Hymns,2,297
 Δημήτηρ,Homeric Hymns,2,302
 ἅπας,Homeric Hymns,2,303
 βαθύζωνος,Homeric Hymns,2,304
@@ -3615,8 +3603,8 @@ compound,work,book,line_num
 πάμπας (*),Homeric Hymns,2,310
 ἐρικυδής,Homeric Hymns,2,311
 χρυσόπτερος,Homeric Hymns,2,314
-Δημήτρ,Homeric Hymns,2,315
-ἠύκομος,Homeric Hymns,2,315
+Δημήτηρ,Homeric Hymns,2,315
+εὔκομος,Homeric Hymns,2,315
 πολυήρατος,Homeric Hymns,2,315
 κελαινεφής,Homeric Hymns,2,316
 Δημήτηρ,Homeric Hymns,2,319
@@ -3657,7 +3645,7 @@ compound,work,book,line_num
 αὐτοκασίγνητος,Homeric Hymns,2,364
 ἀθάνατος,Homeric Hymns,2,366
 ἐναίσιμος,Homeric Hymns,2,369
-εὐαγέως,Homeric Hymns,2,369
+εὐαγής,Homeric Hymns,2,369
 περίφρων,Homeric Hymns,2,370
 περσεφόνος (*),Homeric Hymns,2,370
 μελιηδής,Homeric Hymns,2,372
@@ -3679,7 +3667,7 @@ compound,work,book,line_num
 ἐνιαυτός,Homeric Hymns,2,399
 ἀθάνατος,Homeric Hymns,2,400
 εὐώδης,Homeric Hymns,2,401
-παντοδαποῖς,Homeric Hymns,2,402
+παντοδαπός,Homeric Hymns,2,402
 Πολυδέγμων,Homeric Hymns,2,404
 περικαλλής,Homeric Hymns,2,405
 περσεφόνος (*),Homeric Hymns,2,405
@@ -3689,7 +3677,7 @@ compound,work,book,line_num
 μελιηδής,Homeric Hymns,2,412
 Λεύκιππος,Homeric Hymns,2,418
 καλλίρροος (*),Homeric Hymns,2,419
-καλυκώπις,Homeric Hymns,2,420
+καλυκῶπις,Homeric Hymns,2,420
 μηλοβοτήρ (*),Homeric Hymns,2,420
 ὠκύροος,Homeric Hymns,2,420
 ἀδμής,Homeric Hymns,2,421
@@ -3707,14 +3695,14 @@ compound,work,book,line_num
 βαρύκτυπος,Homeric Hymns,2,441
 εὐρύωψ,Homeric Hymns,2,441
 Δημήτηρ,Homeric Hymns,2,442
-ἠύκομος,Homeric Hymns,2,442
+εὔκομος,Homeric Hymns,2,442
 κυανόπεπλος,Homeric Hymns,2,442
 ἀθάνατος,Homeric Hymns,2,444
 ἀθάνατος,Homeric Hymns,2,447
 φερέσβιος,Homeric Hymns,2,450
 φερέσβιος,Homeric Hymns,2,451
-πανάφυλλον,Homeric Hymns,2,452
-Δημήτρ,Homeric Hymns,2,453
+πανάφυλλος,Homeric Hymns,2,452
+Δημήτηρ,Homeric Hymns,2,453
 καλλίσφυρος,Homeric Hymns,2,453
 ἀτρύγετος,Homeric Hymns,2,457
 λιπαροκρήδεμνος,Homeric Hymns,2,459
@@ -3727,11 +3715,11 @@ compound,work,book,line_num
 Δημήτηρ,Homeric Hymns,2,470
 εὐστέφανος,Homeric Hymns,2,470
 ἐρίβωλος,Homeric Hymns,2,471
-θεμιστοπόλοις,Homeric Hymns,2,473
+θεμιστοπόλος,Homeric Hymns,2,473
 Διοκλής,Homeric Hymns,2,474
 πλήξιππος,Homeric Hymns,2,474
 Τριπτόλεμος,Homeric Hymns,2,474
-Εὐμόλπος,Homeric Hymns,2,475
+Εὔμολπος,Homeric Hymns,2,475
 Διοκλής,Homeric Hymns,2,477
 Πολύξεινος,Homeric Hymns,2,477
 Τριπτόλεμος,Homeric Hymns,2,477
@@ -3745,7 +3733,7 @@ compound,work,book,line_num
 ἐφέστιος,Homeric Hymns,2,488
 ἀμφίρυτος,Homeric Hymns,2,491
 ἀγλαόδωρος,Homeric Hymns,2,492
-ὡρηφόρε,Homeric Hymns,2,492
+ὡρηφόρος,Homeric Hymns,2,492
 περικαλλής,Homeric Hymns,2,493
 περσεφόνος (*),Homeric Hymns,2,493
 θυμαρής (*),Homeric Hymns,2,494
@@ -3753,7 +3741,7 @@ compound,work,book,line_num
 τερπικέραυνος,Homeric Hymns,3,5
 τοξοφόρος,Homeric Hymns,3,13
 ἰοχέαιρα,Homeric Hymns,3,15
-εὔυμνον,Homeric Hymns,3,19
+εὔυμνος,Homeric Hymns,3,19
 ἠγάθεος,Homeric Hymns,3,37
 ἑκηβόλος,Homeric Hymns,3,45
 ἑκάεργος,Homeric Hymns,3,56
@@ -3804,7 +3792,7 @@ compound,work,book,line_num
 μετόπισθεν (*),Homeric Hymns,3,173
 ἑκηβόλος,Homeric Hymns,3,177
 ἀργυρότοξος,Homeric Hymns,3,178
-ἠύκομος,Homeric Hymns,3,178
+εὔκομος,Homeric Hymns,3,178
 ἐρικυδής,Homeric Hymns,3,182
 ἄμβροτος,Homeric Hymns,3,184
 ἀθάνατος,Homeric Hymns,3,188
@@ -3814,16 +3802,15 @@ compound,work,book,line_num
 εὐπλόκαμος,Homeric Hymns,3,194
 εὔφρων (*),Homeric Hymns,3,194
 ἰοχέαιρα,Homeric Hymns,3,199
-ὁμοτρόφος,Homeric Hymns,3,199
+ὁμότροφος,Homeric Hymns,3,199
 ἀργεϊφόντης,Homeric Hymns,3,200
 εὔσκοπος,Homeric Hymns,3,200
 μητιέτης (*),Homeric Hymns,3,205
 χρυσοπλόκαμος,Homeric Hymns,3,205
 ἀθάνατος,Homeric Hymns,3,206
-εὔυμνον,Homeric Hymns,3,207
+εὔυμνος,Homeric Hymns,3,207
 ἀντίθεος,Homeric Hymns,3,210
 Εὔιππος,Homeric Hymns,3,210
-Λεύκιππος,Homeric Hymns,3,212
 Λεύκιππος,Homeric Hymns,3,212
 ἑκατήβολος,Homeric Hymns,3,215
 ἑκατήβολος,Homeric Hymns,3,222
@@ -3895,7 +3882,7 @@ compound,work,book,line_num
 τερψίμβροτος,Homeric Hymns,3,411
 εὐεργής,Homeric Hymns,3,418
 ἑκάεργος,Homeric Hymns,3,420
-εὐκτιτος,Homeric Hymns,3,423
+εὔκτιτος,Homeric Hymns,3,423
 Πυλοιγενής,Homeric Hymns,3,424
 ἑκάεργος,Homeric Hymns,3,440
 ἄδυτος,Homeric Hymns,3,443
@@ -3929,7 +3916,7 @@ compound,work,book,line_num
 εὐπλόκαμος,Homeric Hymns,4,7
 λευκώλενος,Homeric Hymns,4,8
 ἀθάνατος,Homeric Hymns,4,9
-ἀρίσημα,Homeric Hymns,4,12
+ἀρίσημος,Homeric Hymns,4,12
 πολύτροπος,Homeric Hymns,4,13
 ἀθάνατος,Homeric Hymns,4,16
 ἑκηβόλος,Homeric Hymns,4,18
@@ -3953,7 +3940,7 @@ compound,work,book,line_num
 ἐπίκουρος,Homeric Hymns,4,97
 δημιοεργός,Homeric Hymns,4,98
 εὐρυμέτωπος,Homeric Hymns,4,102
-ὑψιμέλαθρον,Homeric Hymns,4,103
+ὑψιμέλαθρος,Homeric Hymns,4,103
 ἀριπρεπής,Homeric Hymns,4,104
 ἐρίμυκος,Homeric Hymns,4,105
 ὑπόβρυξ (*),Homeric Hymns,4,116
@@ -3962,7 +3949,7 @@ compound,work,book,line_num
 ἄκριτος,Homeric Hymns,4,126
 δυώδεκα (*),Homeric Hymns,4,128
 ἀθάνατος,Homeric Hymns,4,131
-ὑψιμέλαθρον,Homeric Hymns,4,134
+ὑψιμέλαθρος,Homeric Hymns,4,134
 βαθυδίνης,Homeric Hymns,4,139
 παννύχιος,Homeric Hymns,4,141
 ἐριούνιος,Homeric Hymns,4,145
@@ -3983,7 +3970,7 @@ compound,work,book,line_num
 βαθύρροος,Homeric Hymns,4,185
 πολυήρατος,Homeric Hymns,4,186
 γαιήοχος,Homeric Hymns,4,187
-ἐρισφαράγου,Homeric Hymns,4,187
+ἐρισφάραγος,Homeric Hymns,4,187
 ἐρικυδής,Homeric Hymns,4,189
 κατόπισθεν,Homeric Hymns,4,194
 ὁμόφρων,Homeric Hymns,4,195
@@ -4028,7 +4015,7 @@ compound,work,book,line_num
 ὑψιβρεμέτης,Homeric Hymns,4,329
 μενοεικής,Homeric Hymns,4,330
 ἑκάεργος,Homeric Hymns,4,333
-κερτόμος,Homeric Hymns,4,338
+κέρτομος,Homeric Hymns,4,338
 πολύφλοισβος,Homeric Hymns,4,341
 ἀμήχανος,Homeric Hymns,4,346
 εὐρυμέτωπος,Homeric Hymns,4,355
@@ -4041,9 +4028,9 @@ compound,work,book,line_num
 ὁμόφρων,Homeric Hymns,4,391
 αἰγίοχος,Homeric Hymns,4,396
 περικαλλής,Homeric Hymns,4,397
-ὑψιμέλαθρον,Homeric Hymns,4,399
+ὑψιμέλαθρος,Homeric Hymns,4,399
 δολόμητις (*),Homeric Hymns,4,405
-νεογνὸν,Homeric Hymns,4,406
+νεογνός,Homeric Hymns,4,406
 ἀργεϊφόντης,Homeric Hymns,4,414
 ἐρικυδής,Homeric Hymns,4,416
 ἑκηβόλος,Homeric Hymns,4,417
@@ -4144,7 +4131,7 @@ compound,work,book,line_num
 ἄλοχος,Homeric Hymns,5,148
 ἑκηβόλος,Homeric Hymns,5,151
 φιλομειδής (*),Homeric Hymns,5,155
-εὐστρωτός,Homeric Hymns,5,157
+εὔστρωτος,Homeric Hymns,5,157
 βαρύφθογγος,Homeric Hymns,5,159
 εὐποίητος,Homeric Hymns,5,161
 ἀθάνατος,Homeric Hymns,5,167
@@ -4157,7 +4144,6 @@ compound,work,book,line_num
 ἄμβροτος,Homeric Hymns,6,6
 ἀθάνατος,Homeric Hymns,6,7
 εὔτυκτος,Homeric Hymns,6,7
-ἀνάθεμα (*),Homeric Hymns,6,9
 ὀρείχαλκος,Homeric Hymns,6,9
 ἄργυφος (*),Homeric Hymns,6,10
 χρυσάμπυξ,Homeric Hymns,6,12
@@ -4193,7 +4179,7 @@ compound,work,book,line_num
 ἐρίβρομος,Homeric Hymns,7,56
 εὔωψ (*),Homeric Hymns,7,58
 βρισάρματος,Homeric Hymns,8,1
-ὑπερμενέτα,Homeric Hymns,8,1
+ὑπερμενέτης,Homeric Hymns,8,1
 χρυσεοπήληξ,Homeric Hymns,8,1
 ὀβριμόθυμος,Homeric Hymns,8,2
 πολισσόος,Homeric Hymns,8,2
@@ -4201,11 +4187,11 @@ compound,work,book,line_num
 χαλκοκορυστής,Homeric Hymns,8,2
 ἀμογητός,Homeric Hymns,8,3
 δορισθενής,Homeric Hymns,8,3
-καρτερόχειρος,Homeric Hymns,8,3
+καρτερόχειρ,Homeric Hymns,8,3
 εὐπόλεμος,Homeric Hymns,8,4
 συναρωγός,Homeric Hymns,8,4
 ἀντίβιος,Homeric Hymns,8,5
-πυραυγέα,Homeric Hymns,8,6
+πυραυγής,Homeric Hymns,8,6
 σκηπτοῦχος,Homeric Hymns,8,6
 Ἑπτάπορος,Homeric Hymns,8,7
 ζαφλεγής,Homeric Hymns,8,8
@@ -4215,7 +4201,7 @@ compound,work,book,line_num
 δυσμενής,Homeric Hymns,8,17
 κασίγνητος,Homeric Hymns,9,1
 ἰοχέαιρα,Homeric Hymns,9,2
-ὁμοτρόφος,Homeric Hymns,9,2
+ὁμότροφος,Homeric Hymns,9,2
 βαθύσχοινον,Homeric Hymns,9,3
 παγχρύσεος,Homeric Hymns,9,4
 ἀργυρότοξος,Homeric Hymns,9,5
@@ -4235,12 +4221,11 @@ compound,work,book,line_num
 κασίγνητος,Homeric Hymns,12,3
 τερπικέραυνος,Homeric Hymns,12,5
 Δημήτηρ,Homeric Hymns,13,1
-Δημήτρ,Homeric Hymns,13,1
-ἠύκομος,Homeric Hymns,13,1
+εὔκομος,Homeric Hymns,13,1
 περικαλλής,Homeric Hymns,13,2
 περσεφόνος (*),Homeric Hymns,13,2
 ἔναυλος,Homeric Hymns,14,5
-Ἡρακλέης,Homeric Hymns,15,1
+Ἡρακλῆς,Homeric Hymns,15,1
 ἐπιχθόνιος,Homeric Hymns,15,2
 καλλίχορος,Homeric Hymns,15,2
 κελαινεφής,Homeric Hymns,15,3
@@ -4260,14 +4245,14 @@ compound,work,book,line_num
 λευκώλενος,Homeric Hymns,18,8
 ἀθάνατος,Homeric Hymns,18,9
 διάκτορος,Homeric Hymns,18,12
-αἰγίπους,Homeric Hymns,19,2
+αἰγιπόδης,Homeric Hymns,19,2
 δικέρως,Homeric Hymns,19,2
-φιλόκροτον,Homeric Hymns,19,2
+φιλόκροτος,Homeric Hymns,19,2
 χορογηθής,Homeric Hymns,19,3
 αἰγίλιψ,Homeric Hymns,19,4
-ἀγλαέθειρον,Homeric Hymns,19,5
+ἀγλαέθειρος,Homeric Hymns,19,5
 ἠλίβατος,Homeric Hymns,19,10
-μηλόσκοπος,Homeric Hymns,19,11
+μηλοσκόπος,Homeric Hymns,19,11
 πολυανθής,Homeric Hymns,19,17
 μελίγηρυς,Homeric Hymns,19,18
 λιγύμολπος,Homeric Hymns,19,19
@@ -4279,14 +4264,14 @@ compound,work,book,line_num
 ἐριούνιος,Homeric Hymns,19,28
 ἅπας,Homeric Hymns,19,29
 πολυπῖδαξ,Homeric Hymns,19,30
-ψαφαρότριχα,Homeric Hymns,19,32
+ψαφαρόθριξ,Homeric Hymns,19,32
 Δρύοψ,Homeric Hymns,19,34
 εὐπλόκαμος,Homeric Hymns,19,34
-τερατωπόν,Homeric Hymns,19,36
-αἰγίπους,Homeric Hymns,19,37
+τερατωπός,Homeric Hymns,19,36
+αἰγιπόδης,Homeric Hymns,19,37
 δικέρως,Homeric Hymns,19,37
 ἡδυγέλως,Homeric Hymns,19,37
-φιλόκροτον,Homeric Hymns,19,37
+φιλόκροτος,Homeric Hymns,19,37
 ἀμείλιχος,Homeric Hymns,19,39
 ἠυγένειος,Homeric Hymns,19,39
 ἐριούνιος,Homeric Hymns,19,40
@@ -4296,7 +4281,7 @@ compound,work,book,line_num
 ἀθάνατος,Homeric Hymns,19,44
 ἀθάνατος,Homeric Hymns,19,46
 Διόνυσος,Homeric Hymns,19,46
-περίαλλα,Homeric Hymns,19,46
+περίαλλος,Homeric Hymns,19,46
 κλυτόμητις,Homeric Hymns,20,1
 γλαυκῶπις,Homeric Hymns,20,2
 κλυτοτέχνης,Homeric Hymns,20,5
@@ -4320,14 +4305,14 @@ compound,work,book,line_num
 ἑκηβόλος,Homeric Hymns,25,2
 Διόνυσος,Homeric Hymns,26,1
 ἐρίβρομος,Homeric Hymns,26,1
-κισσοκόμην,Homeric Hymns,26,1
+κισσοκόμης,Homeric Hymns,26,1
 ἐρικυδής,Homeric Hymns,26,2
-ἠύκομος,Homeric Hymns,26,3
+εὔκομος,Homeric Hymns,26,3
 ἐνδυκής (*),Homeric Hymns,26,4
 ἀθάνατος,Homeric Hymns,26,6
 εὐώδης,Homeric Hymns,26,6
 μεταρίθμιος,Homeric Hymns,26,6
-πολύυμνον,Homeric Hymns,26,7
+πολύυμνος,Homeric Hymns,26,7
 ἔναυλος,Homeric Hymns,26,8
 ἄσπετος,Homeric Hymns,26,10
 Διόνυσος,Homeric Hymns,26,11
@@ -4348,7 +4333,7 @@ compound,work,book,line_num
 καλλίσφυρος,Homeric Hymns,27,19
 ἀθάνατος,Homeric Hymns,27,20
 ἔξοχος,Homeric Hymns,27,20
-ἠύκομος,Homeric Hymns,27,21
+εὔκομος,Homeric Hymns,27,21
 ἀμείλιχος,Homeric Hymns,28,2
 γλαυκῶπις,Homeric Hymns,28,2
 πολύμητις,Homeric Hymns,28,2
@@ -4404,7 +4389,7 @@ compound,work,book,line_num
 ἀθάνατος,Homeric Hymns,31,8
 πρόσωπος (*),Homeric Hymns,31,12
 τηλαυγής,Homeric Hymns,31,13
-λεπτουργός,Homeric Hymns,31,14
+λεπτουργής,Homeric Hymns,31,14
 χρυσόζυγος,Homeric Hymns,31,15
 θέσπις (*),Homeric Hymns,31,16
 θυμαρής (*),Homeric Hymns,31,17
@@ -4441,8 +4426,8 @@ compound,work,book,line_num
 ἀπονόσφι,Homeric Hymns,33,16
 ἐπιβήτωρ,Homeric Hymns,33,18
 ἀναιδής (*),Kaminos,302,7
-Ἄσβολον,Kaminos,302,9
-Σύντριβος,Kaminos,302,9
+Ἄσβολος,Kaminos,302,9
+Σύντριψ,Kaminos,302,9
 Ὠμόδαμος,Kaminos,302,10
 πολυφάρμακος,Kaminos,302,15
 Ἡρακλῆς (*),Kaminos,302,18
@@ -4462,7 +4447,7 @@ compound,work,book,line_num
 εὐαίχμης (*),Megalai Ehoiai,251a,9
 Χαιρεσίλαος,Megalai Ehoiai,251a,10
 Ἰόλαος,Megalai Ehoiai,252,1
-Λειπεφίλην,Megalai Ehoiai,252,2
+λειπέφιλος (*),Megalai Ehoiai,252,2
 εὐειδής,Megalai Ehoiai,252,4
 ἱππόδαμος,Megalai Ehoiai,252,6
 ἄλοχος,Megalai Ehoiai,257,2
@@ -4475,19 +4460,19 @@ compound,work,book,line_num
 μέροψ (*),Melampodia,276,5
 αἰειγενετής,Precepts of Chiron,283,3
 Ἀμφιτρύων,Shield,1,2
-Ἠλεκτρύωνος,Shield,1,3
+Ἠλεκτρύων,Shield,1,3
 λαοσσόος,Shield,1,3
 πολύχρυσος,Shield,1,8
 ἀκοίτης,Shield,1,9
-φερεσσακέας,Shield,1,13
+φερεσσακής,Shield,1,13
 παράκοιτος (*),Shield,1,14
 ἐφίμερος,Shield,1,15
 εὔσφυρος,Shield,1,16
-Ἠλεκτρύωνος,Shield,1,16
+Ἠλεκτρύων,Shield,1,16
 κασίγνητος,Shield,1,17
 μεγάθυμος,Shield,1,17
 ἄλοχος,Shield,1,18
-Τηλεβοάων,Shield,1,19
+Τηλεβόαι,Shield,1,19
 πλήξιππος,Shield,1,24
 ἀγχέμαχος,Shield,1,25
 μεγάθυμος,Shield,1,25
@@ -4495,7 +4480,7 @@ compound,work,book,line_num
 ἐννύχιος,Shield,1,32
 μητιέτης (*),Shield,1,33
 θέσκελος,Shield,1,34
-Ἠλεκτρύωνος,Shield,1,35
+Ἠλεκτρύων,Shield,1,35
 τανύσφυρος,Shield,1,35
 Ἀμφιτρύων,Shield,1,37
 λαοσσόος,Shield,1,37
@@ -4528,11 +4513,11 @@ compound,work,book,line_num
 εὐστέφανος,Shield,1,80
 εὐκτίμενος,Shield,1,81
 εὐρυμέτωπος,Shield,1,82
-Ἠλεκτρύωνος,Shield,1,82
+Ἠλεκτρύων,Shield,1,82
 ἡνίοχος,Shield,1,83
 τανύπεπλος,Shield,1,83
 εὔσφυρος,Shield,1,86
-Ἠλεκτρύωνος,Shield,1,86
+Ἠλεκτρύων,Shield,1,86
 ἄλοχος,Shield,1,87
 ἐνιαυτός,Shield,1,87
 ἐναλίγκιος,Shield,1,88
@@ -4564,13 +4549,13 @@ compound,work,book,line_num
 Ἀδάμας,Shield,1,137
 Ἡρακλῆς (*),Shield,1,138
 παναίολος,Shield,1,139
-ὑπολαμπὲς,Shield,1,142
+ὑπολαμπής,Shield,1,142
 Ἀδάμας,Shield,1,144
 ἔμπαλιν,Shield,1,145
 ἄπλητος,Shield,1,147
 μέτωψ,Shield,1,147
 ἀντίβιος,Shield,1,150
-οἵτις,Shield,1,150
+ὅστις,Shield,1,150
 παλίωξις,Shield,1,154
 Προΐωξις,Shield,1,154
 ἀνδροκτασία,Shield,1,155
@@ -4583,7 +4568,7 @@ compound,work,book,line_num
 ἀθάνατος,Shield,1,182
 ἐπιείκελος,Shield,1,182
 ἐνάντιος,Shield,1,184
-Ἄσβολον,Shield,1,185
+Ἄσβολος,Shield,1,185
 μελαγχαίτης,Shield,1,186
 Περιμήδης,Shield,1,187
 αὐτοσχεδόν,Shield,1,190
@@ -4597,10 +4582,9 @@ compound,work,book,line_num
 ἀμαιμάκετος,Shield,1,207
 εὔορμος,Shield,1,207
 κυκλοτερής,Shield,1,208
-πανέφθου,Shield,1,208
+πάνεφθος,Shield,1,208
 ἀμφίβληστρον,Shield,1,215
 εὔκομος,Shield,1,216
-ἠύκομος,Shield,1,216
 μελάνδετος,Shield,1,221
 μετάφρενον,Shield,1,223
 ἄπλητος,Shield,1,230
@@ -4608,7 +4592,7 @@ compound,work,book,line_num
 εὔδμητος,Shield,1,242
 ἄπλητος,Shield,1,250
 δαφοινός,Shield,1,250
-δεινώψ (*),Shield,1,250
+δεινωπός,Shield,1,250
 ὑφήσσων,Shield,1,258
 ἄτροπος,Shield,1,259
 προφερής,Shield,1,260
@@ -4659,7 +4643,7 @@ compound,work,book,line_num
 ἡνίοχος,Shield,1,372
 καλλίθριξ,Shield,1,372
 ὑψίκομος,Shield,1,376
-τανύρριζοι,Shield,1,377
+τανύρριζος,Shield,1,377
 θέσπις (*),Shield,1,383
 μητιέτης (*),Shield,1,383
 μεγαθαρσής,Shield,1,385
@@ -4669,7 +4653,7 @@ compound,work,book,line_num
 Διόνυσος,Shield,1,400
 ἀγκυλοχείλης,Shield,1,405
 γαμψῶνυξ,Shield,1,405
-ὀρεσσινόμου,Shield,1,407
+ὀρεσσινόμος,Shield,1,407
 ἀΐδρις,Shield,1,410
 ὑπερμενής,Shield,1,413
 Ἀμφιτρύων (*),Shield,1,416
@@ -4916,7 +4900,7 @@ compound,work,book,line_num
 πεντηκοντακέφαλος,Theogony,1,312
 λευκώλενος,Theogony,1,314
 ἄπλητος,Theogony,1,315
-Ἡρακλέης (*),Theogony,1,315
+Ἡρακλῆς (*),Theogony,1,315
 Ἀμφιτρύων (*),Theogony,1,317
 ἀρηΐφιλος,Theogony,1,317
 Ἰόλαος,Theogony,1,317
@@ -4925,7 +4909,7 @@ compound,work,book,line_num
 ποδώκης,Theogony,1,320
 Βελλεροφόντης,Theogony,1,325
 παράκοιτος (*),Theogony,1,328
-Ἡρακλέης (*),Theogony,1,332
+Ἡρακλῆς (*),Theogony,1,332
 παγχρύσεος,Theogony,1,335
 βαθυδίνης,Theogony,1,338
 Ἠριδανός,Theogony,1,338
@@ -5051,7 +5035,7 @@ compound,work,book,line_num
 Ἰαπετός (*),Theogony,1,528
 ἀεικής (*),Theogony,1,529
 ὑψιμέδων,Theogony,1,529
-Ἡρακλέης,Theogony,1,530
+Ἡρακλῆς,Theogony,1,530
 Θηβαγενής,Theogony,1,530
 πολυβοτήρ (*),Theogony,1,531
 ἀριδείκετος,Theogony,1,532
@@ -5076,11 +5060,11 @@ compound,work,book,line_num
 τηλέσκοπος,Theogony,1,566
 ὑψιβρεμέτης,Theogony,1,568
 τηλέσκοπος,Theogony,1,569
-ἀμφιγύεις,Theogony,1,571
+ἀμφιγυήεις,Theogony,1,571
 περικλυτός,Theogony,1,571
 γλαυκῶπις,Theogony,1,573
 νεοθηλής,Theogony,1,576
-ἀμφιγύεις,Theogony,1,579
+ἀμφιγυήεις,Theogony,1,579
 περικλυτός,Theogony,1,579
 γλαυκῶπις,Theogony,1,587
 ὀβριμόπατρος (*),Theogony,1,587
@@ -5200,7 +5184,7 @@ compound,work,book,line_num
 ἀκάματος,Theogony,1,824
 θέσπις (*),Theogony,1,827
 ἀθέσφατος,Theogony,1,830
-ἀσχετος,Theogony,1,832
+ἄσχετος,Theogony,1,832
 ἐριβρύχης,Theogony,1,832
 ἀναιδής,Theogony,1,833
 ἀμήχανος,Theogony,1,836
@@ -5345,7 +5329,7 @@ compound,work,book,line_num
 αἰγίοχος,Theogony,1,1022
 αὐτόματος,Wedding of Ceyx,264,1
 τράπεζα,Wedding of Ceyx,266a,4a
-καθέδρας,Wedding of Ceyx,266a,5
+καθέδρα,Wedding of Ceyx,266a,5
 τρίπους,Wedding of Ceyx,266a,5
 ἄφατος,Works and Days,1,3
 ἄρρητος,Works and Days,1,4
@@ -5558,7 +5542,7 @@ compound,work,book,line_num
 καταθνητός,Works and Days,1,484
 ἀπείρων,Works and Days,1,487
 ὀψαρότης,Works and Days,1,490
-πρῳαρότης,Works and Days,1,490
+πρῳηρότης,Works and Days,1,490
 ἐπαλής,Works and Days,1,493
 ἀμήχανος (*),Works and Days,1,496
 ἀεργός,Works and Days,1,498

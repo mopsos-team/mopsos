@@ -3,7 +3,9 @@
  *  Two standalone panels plus three SQL-driven, D3-rendered views over the
  *  shared corpus database:
  *    compound   - nominal compounds: searchable by member string, member
- *                 syntactic category, and attesting work; shows the
+ *                 syntactic category, and attesting work, with a box that
+ *                 leaves out the uncertain analyses and a read-only SQL
+ *                 console over the compound tables; shows the
  *                 member-category pairing (heatmap), the metrical
  *                 localization of the matching compounds (from the merged
  *                 morphology table), a clickable table of matches, and a
@@ -60,6 +62,12 @@
     slotFeat: $("mtSlotFeat"),
     // compound (standalone panel)
     cmpWork: $("mtCmpWork"),
+    cmpNoUnc: $("mtCmpNoUncertain"),
+    cmpSqlInput: $("mtCmpSqlInput"),
+    cmpSqlRun: $("mtCmpSqlRun"),
+    cmpSqlReset: $("mtCmpSqlReset"),
+    cmpSqlStatus: $("mtCmpSqlStatus"),
+    cmpSqlOut: $("mtCmpSqlOut"),
     cmpSearch: $("mtCmpSearch"),
     cmpSearchMenu: $("mtCmpSearchMenu"),
     cmpDetail: $("mtCmpDetail"),
@@ -301,6 +309,12 @@
   const CATLABEL = { v: "verb", n: "noun", a: "adjective", p: "pronoun", d: "adverb",
     r: "preposition", m: "numeral", u: "uncertain", "a/n": "adjective or noun" };
   const UNCERTAIN_NOTE = "This analysis is uncertain. Exercise caution.";
+  // What the "Exclude uncertain analyses" box leaves out, defined once: an
+  // analysis flagged uncertain, or one with a member whose category is
+  // uncertain. A compound with any such analysis is left out as a whole,
+  // its other analyses included. The SQL console starts from the same
+  // condition.
+  const UNCERTAIN_SQL = "uncertain = '1' OR member1_category = 'u' OR member2_category = 'u'";
   // A clickable Greek word: opens the site-wide attestation popup.
   function wlink(w) { return w ? '<span class="wlink" data-word="' + UI.esc(w) + '">' + UI.esc(w) + "</span>" : "\u2013"; }
   // Parse a line's concatenated H/L syllable string into "DDSDDS" etc.
@@ -537,6 +551,7 @@
   function compoundFilters() {
     return {
       work: el.cmpWork.value,
+      noUncertain: !!(el.cmpNoUnc && el.cmpNoUnc.checked),
       m1: memberNeedle(el.cmpM1, 1),
       m2: memberNeedle(el.cmpM2, 2),
       m1cat: el.cmpM1Cat.value,
@@ -555,11 +570,13 @@
     if (f.m2cat) bits.push("with second member " + withArticle(catLabel(f.m2cat)));
     if (f.m2sub) bits.push("with second member of the \u201c" + f.m2sub + "\u201d subcategory");
     if (f.work) bits.push("attested in the " + f.work);
+    if (f.noUncertain) bits.push("excluding uncertain analyses");
     return bits.join(", ");
   }
   function filteredCompounds(f) {
     buildCompoundData();
     let rows = compoundRows.slice();
+    if (f.noUncertain) rows = rows.filter((r) => !uncertainLemmas.has(r.lemma));
     if (f.m1cat) rows = rows.filter((r) => r.member1_category === f.m1cat);
     if (f.m2cat) rows = rows.filter((r) => r.member2_category === f.m2cat);
     if (f.m1sub) rows = rows.filter((r) => r.member1_subcategory === f.m1sub);
@@ -1043,14 +1060,19 @@
    * the equivalent Python). ------------------------------------------------- */
   let compoundItems = null, compoundAttestations = null, infinitiveItems = null;
   let compoundRows = null, compoundByLemma = null, compoundByKey = null, compoundLookup = null;
+  let uncertainLemmas = null;
   let compoundDetailActive = false;
   let compoundDetailKey = null;
 
+  // derivative (accent-stripped) -> the headwords that list it
+  let includeOwners = new Map();
   function buildCompoundData() {
     if (compoundItems) return;
     compoundRows = SQL.objects(
       "SELECT lemma, lemma_search, inferred, segmentation, member1, member1_category, member1_subcategory, member2, member2_category, member2_subcategory, link_to, uncertain\n" +
       "FROM " + q("ncompounds_analysis") + " ORDER BY lemma;");
+    uncertainLemmas = new Set(SQL.objects("SELECT DISTINCT lemma FROM " + q("ncompounds_analysis") +
+      " WHERE " + UNCERTAIN_SQL + ";").map((r) => r.lemma));
     // One item per exact headword, however many analyses it has. Headwords that
     // differ only in capitalization share a lemma_search but stay separate
     // records (Εὔμηλος the name, εὔμηλος the adjective).
@@ -1078,6 +1100,7 @@
     // entry is a corpus lemma where it can be, otherwise a surface form
     // (ἀτρεκέως is lemmatized under ἀτρεκής); some match neither.
     const INC = q("ncompounds_include");
+    includeOwners = new Map();
     const asLemma = new Set(SQL.objects("SELECT DISTINCT include_search k FROM " + INC +
       " WHERE include_search IN (SELECT lemma_search FROM " + q(TABLE) + ");").map((r) => r.k));
     const asForm = new Set(SQL.objects("SELECT DISTINCT include_search k FROM " + INC +
@@ -1086,6 +1109,8 @@
       const it = compoundByLemma.get(r.lemma);
       if (!it) return;
       it.include.push({ form: r.include, key: r.include_search, attested: asLemma.has(r.include_search) || asForm.has(r.include_search) });
+      if (!includeOwners.has(r.include_search)) includeOwners.set(r.include_search, new Set());
+      includeOwners.get(r.include_search).add(it.lemma);
       if (asLemma.has(r.include_search)) it.incLemma.add(r.include_search);
       else if (asForm.has(r.include_search)) it.incForm.add(r.include_search);
     });
@@ -1129,11 +1154,20 @@
    * no corpus tokens directly is therefore retried (1) as a SURFACE FORM
    * (the catalogue form is itself an inflected token), then (2) under a
    * RELATED CORPUS LEMMA sharing its stem (a fixed ending list, plus final
-   * ψ/ξ unpacked to π / κ γ χ, prefix-matched with a length guard). Only
+   * ψ/ξ unpacked to π / κ γ χ, prefix-matched with a length guard; verbs and
+   * lemmata that belong to another catalogue entry are left out). Only
    * when all three fail does the record fall back to catalogue citations.
    * A headword with a capitalization twin matches the corpus lemma exactly
    * instead, and the Include derivatives are added on top in every case. */
   const corpusKeyCache = new Map();
+  // A corpus lemma that is another catalogue entry (a headword, or a
+  // derivative listed under another headword) is not borrowed by the stem match.
+  function ownedElsewhere(k, item) {
+    const head = compoundByKey.get(k);
+    if (head && head !== item) return true;
+    const owners = includeOwners.get(k);
+    return !!owners && !owners.has(item.lemma);
+  }
   const STEM_ENDINGS = ["οισιν", "ησιν", "εντων", "εσσα", "οισι", "οιο", "ουσ", "εισ", "οσ", "ον", "ου",
     "ων", "οι", "ησ", "ην", "ασ", "αι", "εσ", "ισ", "ιν", "υσ", "ωσ", "ωρ", "εν", "η", "α", "ω", "υ"];
   function corpusKeyInfo(item) {
@@ -1156,8 +1190,8 @@
       if (key.length >= 4 && key.endsWith("\u03be")) ["\u03ba", "\u03b3", "\u03c7"].forEach((c) => stems.push(key.slice(0, -1) + c));
       for (const st of stems) {
         const cands = SQL.objects("SELECT DISTINCT lemma_search k, MIN(lemma) l FROM " + q(TABLE) +
-          " WHERE lemma_search LIKE " + sqlStr(st + "%") + " GROUP BY k;")
-          .filter((c) => Math.abs(c.k.length - key.length) <= 4);
+          " WHERE lemma_search LIKE " + sqlStr(st + "%") + " AND COALESCE(pos, '') <> 'v' GROUP BY k;")
+          .filter((c) => Math.abs(c.k.length - key.length) <= 4 && !ownedElsewhere(c.k, item));
         if (cands.length) {
           keys = cands.map((c) => c.k);
           note = "matched under the related corpus lemma" + (cands.length > 1 ? "ta " : " ") + cands.map((c) => c.l).join(", ");
@@ -1455,6 +1489,65 @@
     });
   }
 
+  /* ---------------- Compound SQL console ----------------
+   * Read-only SQL over the compound tables, like the consoles of the other
+   * cards. The member, category and work filters of this panel run in the
+   * browser and cannot be written as one query, so the console does not
+   * follow them. The "Exclude uncertain analyses" box is a plain SQL
+   * condition, and the starting query follows it until the query is edited
+   * by hand (Reset goes back to the starting query). */
+  function compoundStarterSql() {
+    return "SELECT lemma, segmentation, member1, member1_category, member1_subcategory,\n" +
+      "       member2, member2_category, member2_subcategory, inferred, uncertain\n" +
+      "FROM ncompounds_analysis" +
+      (el.cmpNoUnc && el.cmpNoUnc.checked
+        ? "\nWHERE lemma NOT IN (\n  SELECT lemma FROM ncompounds_analysis\n  WHERE " + UNCERTAIN_SQL + ")"
+        : "") +
+      "\nORDER BY lemma_search, lemma;";
+  }
+  function wireCompoundSql() {
+    if (!el.cmpSqlInput || !el.cmpSqlRun) return () => {};
+    const READY = "Ready: write SQL and press Run (or Ctrl+Enter).";
+    let manual = false, shown = false;
+    const status = (msg) => { if (el.cmpSqlStatus) el.cmpSqlStatus.textContent = msg; };
+    const run = () => {
+      const sql = el.cmpSqlInput.value;
+      if (!sql.trim()) { status("Write a SELECT and press Run."); return; }
+      if (!SQL.isReadOnly(sql)) { status("Read-only: only SELECT / WITH / EXPLAIN / PRAGMA are allowed."); return; }
+      let res;
+      try { res = SQL.query(sql); }
+      catch (e) {
+        status("SQL error: " + e.message);
+        el.cmpSqlOut.innerHTML = "";
+        shown = false;
+        return;
+      }
+      UI.renderTable(el.cmpSqlOut, res.columns, res.values, { paginate: true, csvName: "mopsos_compounds_sql" });
+      shown = true;
+      status("OK: " + res.values.length + " row" + (res.values.length === 1 ? "" : "s") + ".");
+    };
+    el.cmpSqlInput.value = compoundStarterSql();
+    status(READY);
+    el.cmpSqlInput.addEventListener("input", () => { manual = true; });
+    el.cmpSqlInput.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) { e.preventDefault(); run(); }
+    });
+    el.cmpSqlRun.addEventListener("click", run);
+    if (el.cmpSqlReset) el.cmpSqlReset.addEventListener("click", () => {
+      manual = false; shown = false;
+      el.cmpSqlInput.value = compoundStarterSql();
+      el.cmpSqlOut.innerHTML = "";
+      status(READY);
+    });
+    // called when the box is ticked or cleared: a query still in its starting
+    // state follows the box, and so does its result if one is on screen
+    return () => {
+      if (manual) return;
+      el.cmpSqlInput.value = compoundStarterSql();
+      if (shown) run();
+    };
+  }
+
   function buildInfinitiveData() {
     if (infinitiveItems) return;
     const rows = SQL.objects(
@@ -1588,6 +1681,8 @@
       [el.cmpWork, el.cmpM1Cat, el.cmpM2Cat, el.cmpM1Sub, el.cmpM2Sub].forEach((c) => {
         if (c) c.addEventListener("change", onCompoundChange);
       });
+      const syncCompoundSql = wireCompoundSql();
+      if (el.cmpNoUnc) el.cmpNoUnc.addEventListener("change", () => { onCompoundChange(); syncCompoundSql(); });
       // one adaptive combo per member slot, fed live by the members compatible
       // with the other slot's current choices (substring matching over the
       // member lemmata; the filter itself reads the +/# anchors, see
@@ -1609,6 +1704,7 @@
     } catch (e) {
       compoundsOk = false;
       el.cmpWork.disabled = true;
+      if (el.cmpNoUnc) el.cmpNoUnc.disabled = true;
       el.cmpDetail.innerHTML = '<p class="small-muted">Compound data not available: ' + UI.esc(e.message) + "</p>";
     }
 

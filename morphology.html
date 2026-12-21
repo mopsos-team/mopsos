@@ -230,6 +230,8 @@
     <ul>
       <li><strong>Members</strong>: search a substring of the member as it surfaces in the compound — the string before the <code>+</code> for the first member, after it for the second (Greek with or without accents, or Beta Code; or click to browse a member). The <code>+</code> anchors the morphological boundary and <code>#</code> the word edge: in the first-member box <code>ο+</code> = first members ending in ‑ο right before the boundary (the linking ‑ο) and <code>#ἀγα</code> = beginning the word; in the second-member box <code>+μων</code> = second members beginning with μων right after the boundary and <code>μων#</code> = ending the word. Because the search runs on just that side of the <code>+</code>, an anchored search is effectively a stem-class search. Alternatively pick a member category or subcategory. The two slots stay mutually compatible: choosing a first member (or its category or subcategory) narrows the second-member lists to the values that actually combine with it, and vice versa.</li>
       <li><strong>Attested in</strong>: any corpus work (Iliad, Odyssey, Theogony, Works and Days) — a compound counts as attested in a work when its lemma, or a listed derivative of it, occurs among that work's tokens (lemma matching across the database) — or any other text whose compounds have been encoded: the Homeric Hymns, the Shield, and the Hesiodic fragments. For these the encoded citations decide, and for the Theogony and Works and Days they count in addition to the tokens. Citations of fragments give the fragment number and the line.</li>
+      <li><strong>Exclude uncertain analyses</strong>: tick the box to leave out every compound that has an analysis marked uncertain (⚠) or a member whose category is uncertain. The list, the figures, the member menus and the lookup then cover only the remaining compounds.</li>
+      <li><strong>Custom queries</strong>: for advanced users, custom SQL queries over the compound tables can be written.</li>
       <li><strong>Lookup</strong>: type Greek (accents optional), Beta Code, or English; substrings match anywhere, and <code>#</code> anchors the word edge — <code>#ἀγα</code> = starts with, <code>μων</code><code>#</code> / <code>mwn#</code> = ends in ‑μων (Beta Code writes long o as w and long e as h, so <code>ths#</code> = ‑της). Choosing one compound shows its members, any other possible analyses, linked compounds, and the derivatives counted with it, then every metrical position it takes in the verse, every occurrence in the corpus (derivatives included) with its line text, and a button that shows all of its lines scanned word by word.</li>
     </ul>
   </div>
@@ -259,7 +261,22 @@
     <div class="grid-3">
       <div class="field"><label for="mtCmpWork"><strong>Attested in</strong></label><select id="mtCmpWork"><option value="">(all works)</option></select></div>
     </div>
-    <div class="field">
+    <p class="help" style="margin:.1rem 0 0;">
+      <label class="regex-toggle"><input type="checkbox" id="mtCmpNoUncertain"> Exclude uncertain analyses <span class="info-tip" tabindex="0" data-tip="Leaves out every compound with an analysis marked uncertain (⚠) or with a member whose category is uncertain">&#9432;</span></label></p>
+    <div class="btn-row">
+      <button class="adv-toggle btn" data-adv="mtCmpSqlPanel">🐉 SQL (for advanced users) ▾</button>
+    </div>
+    <div id="mtCmpSqlPanel" class="adv-panel" hidden>
+      <p class="help">Read-only SQL over the compound tables <code>ncompounds_analysis</code> (one row per analysis), <code>ncompounds_include</code> (the derivatives counted with a compound) and <code>ncompounds_attestations</code> (citations; <code>(*)</code> after the compound marks a derivative), which can be joined with <code>morphology</code>. The filters above do not change the query. Only the <em>Exclude uncertain analyses</em> box does, until you edit it.</p>
+      <textarea class="sqlInput" id="mtCmpSqlInput" spellcheck="false"></textarea>
+      <div class="btn-row" style="margin-top:.5rem;">
+        <button id="mtCmpSqlRun" class="btn btn-primary">Run</button>
+        <button id="mtCmpSqlReset" class="btn">Reset</button>
+      </div>
+      <pre id="mtCmpSqlStatus" class="status" style="margin-top:.55rem;">Ready: write SQL and press Run.</pre>
+      <div id="mtCmpSqlOut" style="margin-top:.5rem;"></div>
+    </div>
+    <div class="field" style="margin-top:.7rem;">
       <label for="mtCmpSearch"><strong>Look up a compound</strong> <span class="help">using (un)accented Greek, Beta Code, or Roman characters; <code>#</code> = word edge: <code>μων#</code> / <code>mwn#</code> = ends in ‑μων, <code>ths#</code> = ends in ‑της, <code>#ἀγα</code> = starts with; <code>+</code> = morphological boundary</span></label>
       <div class="combo">
         <input id="mtCmpSearch" type="text" autocomplete="off" spellcheck="false" placeholder="e.g. ῥοδοδάκτυλος, rododaktulos, finger, μαχ (contains), μων# or mwn# (ends with)…; click to browse">

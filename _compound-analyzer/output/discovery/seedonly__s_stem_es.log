@@ -1,8 +1,0 @@
-seedonly__s_stem_es: vocab 9356, seeds 1514, held out 123, stand-in negatives 685
-AG seams read from seams_s_stem_es_c4_i120.pkl
-round 0: calibration [0.104, 1.035] 1.42; cross-fitted seeds accepted 0.908, stand-in simplex words accepted 0.060; accepted 3771 of 7842 non-seed words  16s
-  linking-score AUC, seeds vs stand-ins: 0.914
-  soft pairs for the next round: 19357 (total weight 2369)
-kept round 0 (AUC 0.914); 3771 non-seed words accepted
-held-out s_stem_es: detected 83.7, seam 78.0, m1 49.6, m2 49.6, all 32.5, forced_seam 92.7, forced_all 34.1; member form top-1 seed 0.5 -> final 0.5; strategy rule recovered: False []
-done 18s
